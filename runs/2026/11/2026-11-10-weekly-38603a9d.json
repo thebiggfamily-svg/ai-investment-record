@@ -1,0 +1,588 @@
+{
+  "agents": [
+    {
+      "agent_name": "central_bank",
+      "attempts": 1,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "context_digest": "fd7413b6d8c9cc11",
+      "context_sha256": "fd7413b6d8c9cc11bc63905c9cf93d8fb8726d9c115a6d4110cb528749842b67",
+      "created_at": "2026-11-10T14:53:33+00:00",
+      "error": null,
+      "input_tokens": 15936,
+      "layer": 2,
+      "model": "claude-sonnet-5",
+      "output": {
+        "commentary": "Both central banks are turning hawkish on substance, not just holding. The Fed's October statement saw two dissents favoring a hike (first hawkish dissent in this cycle) after a run of three straight hikes since July, and US CPI YoY has reaccelerated from 3.3% to 3.7% over two prints — a genuine re-acceleration, not one print. The BoE hiked to 4% (8-1, one member wanted 50bp) and explicitly guided CPI toward ~5% by mid-2027 on energy pass-through, while UK CPI has risen in three straight prints (2.6%→2.9%→3.1%→3.5%). Gilt yields have risen 20-30bp over 3 months despite recent 1m pullback. This is a genuine hawkish turn in both domains with inflation data confirming it across successive readings — more than noise, though not yet a crisis. VIX is elevated (80th percentile) reflecting market unease already pricing some of this. Equities have been resilient (SPX near highs) but the policy path is tightening against risk assets faster than priced a quarter ago.",
+        "data_sufficient": true,
+        "key_assumptions": [
+          {
+            "assumption": "FOMC holds the target range at its December 9 meeting rather than cutting or hiking",
+            "check_after_days": 30,
+            "high": 4.0,
+            "low": 3.75,
+            "measure": "throughout",
+            "series": "fed_target_upper"
+          },
+          {
+            "assumption": "UK CPI YoY does not fall back below 3.0% at the next print, consistent with BoE's own forecast of a rise toward ~5%",
+            "check_after_days": 45,
+            "high": null,
+            "low": 3.0,
+            "measure": "next_release",
+            "series": "uk_cpi_yoy"
+          }
+        ],
+        "p_risk_off": 27,
+        "predictions": {
+          "gbpusd_direction_28d": {
+            "confidence": 36,
+            "value": "flat"
+          },
+          "spx_level_28d": {
+            "high": 7820,
+            "low": 7280,
+            "value": 7560
+          },
+          "spx_level_7d": {
+            "high": 7680,
+            "low": 7420,
+            "value": 7555
+          },
+          "spx_level_90d": {
+            "high": 8050,
+            "low": 7150,
+            "value": 7620
+          },
+          "us10y_direction_28d": {
+            "confidence": 38,
+            "value": "flat"
+          },
+          "vix_direction_7d": {
+            "confidence": 38,
+            "value": "down"
+          }
+        },
+        "recent_own_history_considered": false,
+        "stance": "risk-off",
+        "stance_confidence": 42
+      },
+      "output_tokens": 924,
+      "prompt_digest": "921f506796c7a916",
+      "prompt_sha256": "921f506796c7a916e36d6d56a8590ae9c25705897715c64b689bb0f8438597b0",
+      "prompt_version": "central_bank/1.15.0",
+      "search_calls": 0,
+      "search_queries": [],
+      "status": "ok"
+    }
+  ],
+  "assumptions": [
+    {
+      "agent_name": "central_bank",
+      "assumption": "FOMC holds the target range at its December 9 meeting rather than cutting or hiking",
+      "check_on": "2026-12-10",
+      "high_num": 4.0,
+      "id": 1,
+      "layer": 2,
+      "low_num": 3.75,
+      "made_on": "2026-11-10",
+      "measure": "throughout",
+      "series": "fed_target_upper",
+      "structure_note": null
+    },
+    {
+      "agent_name": "central_bank",
+      "assumption": "UK CPI YoY does not fall back below 3.0% at the next print, consistent with BoE's own forecast of a rise toward ~5%",
+      "check_on": "2026-12-25",
+      "high_num": null,
+      "id": 2,
+      "layer": 2,
+      "low_num": 3.0,
+      "made_on": "2026-11-10",
+      "measure": "next_release",
+      "series": "uk_cpi_yoy",
+      "structure_note": null
+    }
+  ],
+  "backfill": false,
+  "decision": null,
+  "influence": [],
+  "kind": "run",
+  "list_changes": {
+    "entered": [
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "steady_momentum": 28.42036971333623,
+          "universes": [
+            "steady_momentum"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "ACN"
+      },
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "breakout": 15.623885447461916,
+          "universes": [
+            "breakout"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "ALGN"
+      },
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "steady_momentum": 24.55724439596217,
+          "universes": [
+            "steady_momentum"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "BBY"
+      },
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "breakout": 10.494108542364655,
+          "universes": [
+            "breakout"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "BEN"
+      },
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "breakout": 11.676772501535936,
+          "universes": [
+            "breakout"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "BR"
+      },
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "breakout": 21.63274385668743,
+          "universes": [
+            "breakout"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "CLX"
+      },
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "steady_momentum": 29.374247695917507,
+          "universes": [
+            "steady_momentum"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "CRL"
+      },
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "breakout": 14.471786281175891,
+          "universes": [
+            "breakout"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "EXR"
+      },
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "breakout": 15.002381880741812,
+          "universes": [
+            "breakout"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "FERG"
+      },
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "steady_momentum": 23.70015321261064,
+          "universes": [
+            "steady_momentum"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "FISV"
+      },
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "breakout": 10.278613092124832,
+          "universes": [
+            "breakout"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "GWW"
+      },
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "steady_momentum": 24.413755108884246,
+          "universes": [
+            "steady_momentum"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "HAS"
+      },
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "steady_momentum": 25.6132968557154,
+          "universes": [
+            "steady_momentum"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "IDXX"
+      },
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "steady_momentum": 95.19190473886276,
+          "universes": [
+            "steady_momentum"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "MRNA"
+      },
+      {
+        "entry_date": "2026-11-10",
+        "entry_metrics": {
+          "steady_momentum": 27.953542201538365,
+          "universes": [
+            "steady_momentum"
+          ]
+        },
+        "entry_reason": "seeded from Layer 1 — the house had no watchlist",
+        "list_name": "watchlist",
+        "proposed_by_agent": "layer1_seed",
+        "proposed_by_layer": 1,
+        "ticker": "SWK"
+      }
+    ],
+    "removed": []
+  },
+  "made_at": "2026-11-10T14:55:08Z",
+  "predictions": [
+    {
+      "agent_name": "central_bank",
+      "band_version": "1.2.0",
+      "baseline_modal": "up",
+      "baseline_num": 7549.9399,
+      "baseline_on": "2026-11-09",
+      "baseline_text": "up",
+      "comparator_kind": null,
+      "comparator_ref": null,
+      "confidence": null,
+      "confidence_version": "1.0.0",
+      "deviation_from_baseline": 0.06702172556366565,
+      "high_num": 7680.0,
+      "horizon_days": 7,
+      "id": 1,
+      "instrument": "spx",
+      "layer": 2,
+      "low_num": 7420.0,
+      "made_on": "2026-11-10",
+      "p_class": 0.34777556871110993,
+      "pred_type": "level",
+      "resolve_on": "2026-11-16",
+      "subject_kind": null,
+      "subject_ref": null,
+      "value_num": 7555.0,
+      "value_text": null
+    },
+    {
+      "agent_name": "central_bank",
+      "band_version": "1.2.0",
+      "baseline_modal": "up",
+      "baseline_num": 7549.9399,
+      "baseline_on": "2026-11-09",
+      "baseline_text": "down",
+      "comparator_kind": null,
+      "comparator_ref": null,
+      "confidence": null,
+      "confidence_version": "1.0.0",
+      "deviation_from_baseline": 0.13324741830063697,
+      "high_num": 7820.0,
+      "horizon_days": 28,
+      "id": 2,
+      "instrument": "spx",
+      "layer": 2,
+      "low_num": 7280.0,
+      "made_on": "2026-11-10",
+      "p_class": 0.3349083032417586,
+      "pred_type": "level",
+      "resolve_on": "2026-12-07",
+      "subject_kind": null,
+      "subject_ref": null,
+      "value_num": 7560.0,
+      "value_text": null
+    },
+    {
+      "agent_name": "central_bank",
+      "band_version": "1.2.0",
+      "baseline_modal": "up",
+      "baseline_num": 7549.9399,
+      "baseline_on": "2026-11-09",
+      "baseline_text": "down",
+      "comparator_kind": null,
+      "comparator_ref": null,
+      "confidence": null,
+      "confidence_version": "1.0.0",
+      "deviation_from_baseline": 0.9279557311442928,
+      "high_num": 8050.0,
+      "horizon_days": 90,
+      "id": 3,
+      "instrument": "spx",
+      "layer": 2,
+      "low_num": 7150.0,
+      "made_on": "2026-11-10",
+      "p_class": 0.5324006578921321,
+      "pred_type": "level",
+      "resolve_on": "2027-02-08",
+      "subject_kind": null,
+      "subject_ref": null,
+      "value_num": 7620.0,
+      "value_text": null
+    },
+    {
+      "agent_name": "central_bank",
+      "band_version": "1.2.0",
+      "baseline_modal": "down",
+      "baseline_num": 19.92,
+      "baseline_on": "2026-11-09",
+      "baseline_text": "down",
+      "comparator_kind": null,
+      "comparator_ref": null,
+      "confidence": 38,
+      "confidence_version": null,
+      "deviation_from_baseline": null,
+      "high_num": null,
+      "horizon_days": 7,
+      "id": 4,
+      "instrument": "vix",
+      "layer": 2,
+      "low_num": null,
+      "made_on": "2026-11-10",
+      "p_class": 0.38,
+      "pred_type": "direction",
+      "resolve_on": "2026-11-16",
+      "subject_kind": null,
+      "subject_ref": null,
+      "value_num": null,
+      "value_text": "down"
+    },
+    {
+      "agent_name": "central_bank",
+      "band_version": "1.2.0",
+      "baseline_modal": "up",
+      "baseline_num": 4.864,
+      "baseline_on": "2026-11-09",
+      "baseline_text": "down",
+      "comparator_kind": null,
+      "comparator_ref": null,
+      "confidence": 38,
+      "confidence_version": null,
+      "deviation_from_baseline": null,
+      "high_num": null,
+      "horizon_days": 28,
+      "id": 5,
+      "instrument": "us10y",
+      "layer": 2,
+      "low_num": null,
+      "made_on": "2026-11-10",
+      "p_class": 0.38,
+      "pred_type": "direction",
+      "resolve_on": "2026-12-07",
+      "subject_kind": null,
+      "subject_ref": null,
+      "value_num": null,
+      "value_text": "flat"
+    },
+    {
+      "agent_name": "central_bank",
+      "band_version": "1.2.0",
+      "baseline_modal": "up",
+      "baseline_num": 1.336,
+      "baseline_on": "2026-11-09",
+      "baseline_text": "up",
+      "comparator_kind": null,
+      "comparator_ref": null,
+      "confidence": 36,
+      "confidence_version": null,
+      "deviation_from_baseline": null,
+      "high_num": null,
+      "horizon_days": 28,
+      "id": 6,
+      "instrument": "gbpusd",
+      "layer": 2,
+      "low_num": null,
+      "made_on": "2026-11-10",
+      "p_class": 0.36,
+      "pred_type": "direction",
+      "resolve_on": "2026-12-07",
+      "subject_kind": null,
+      "subject_ref": null,
+      "value_num": null,
+      "value_text": "flat"
+    },
+    {
+      "agent_name": "central_bank",
+      "band_version": "1.2.0",
+      "baseline_modal": "up",
+      "baseline_num": null,
+      "baseline_on": "2026-11-09",
+      "baseline_text": null,
+      "comparator_kind": "benchmark",
+      "comparator_ref": "riskfree",
+      "confidence": 42,
+      "confidence_version": null,
+      "deviation_from_baseline": null,
+      "high_num": null,
+      "horizon_days": 90,
+      "id": 7,
+      "instrument": "equity_over_cash",
+      "layer": 2,
+      "low_num": null,
+      "made_on": "2026-11-10",
+      "p_class": 0.42,
+      "pred_type": "direction",
+      "resolve_on": "2027-02-08",
+      "subject_kind": "benchmark",
+      "subject_ref": "primary",
+      "value_num": null,
+      "value_text": "down"
+    },
+    {
+      "agent_name": "central_bank",
+      "band_version": "1.2.0",
+      "baseline_modal": "up",
+      "baseline_num": null,
+      "baseline_on": "2026-11-09",
+      "baseline_text": null,
+      "comparator_kind": "benchmark",
+      "comparator_ref": "riskfree",
+      "confidence": 27,
+      "confidence_version": null,
+      "deviation_from_baseline": null,
+      "high_num": null,
+      "horizon_days": 90,
+      "id": 8,
+      "instrument": "p_risk_off",
+      "layer": 2,
+      "low_num": null,
+      "made_on": "2026-11-10",
+      "p_class": 0.27,
+      "pred_type": "direction",
+      "resolve_on": "2027-02-08",
+      "subject_kind": "benchmark",
+      "subject_ref": "primary",
+      "value_num": null,
+      "value_text": "down"
+    }
+  ],
+  "previous_sha256": null,
+  "published_by": {
+    "app_version": "0.30.0",
+    "code_digest": "sha256:8387aae03456a9e56330bc9cf9fb63d8e610b240dba17bd8877937189c30c636",
+    "options": {
+      "board_time": "12:00",
+      "broker": "t212_demo",
+      "cascade_interval_days": 7,
+      "cascade_time": "09:30",
+      "cascade_weekday": 5,
+      "enable_board": true,
+      "enable_cascade": true,
+      "enable_layer0": true,
+      "enable_public_record": true,
+      "execute_time": "15:30",
+      "layer0_time": "03:30",
+      "log_level": "info",
+      "public_record_backfill_before": "",
+      "public_record_repo": "thebiggfamily-svg/ai-investment-record",
+      "publish_interval_minutes": 30,
+      "resolve_time": "07:00",
+      "snapshot_dir": "/share/house-backups",
+      "snapshot_keep": 30,
+      "snapshot_time": "08:00",
+      "timezone": "Europe/London"
+    }
+  },
+  "rejected_attempts": [],
+  "rendered_at": "2026-11-10T15:15:30Z",
+  "run": {
+    "as_of": "2026-11-09",
+    "completed_at": "2026-11-10T14:55:08+00:00",
+    "notes": " [swept: left running by an interrupted process]",
+    "run_date": "2026-11-10",
+    "run_id": "run-2026-11-10-38603a9d",
+    "session_seen": "2026-11-10",
+    "started_at": "2026-11-10T14:53:19+00:00",
+    "status": "failed",
+    "trigger_type": "scheduled_weekly"
+  },
+  "schema_version": "1",
+  "seq": 1,
+  "source_key": "run-2026-11-10-38603a9d"
+}
