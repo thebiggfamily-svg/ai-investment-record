@@ -1,0 +1,257 @@
+{
+  "backfill": false,
+  "benchmark_base_gbp": 100000.0,
+  "benchmarks": {
+    "primary": 100000.0,
+    "riskfree": 100000.0
+  },
+  "checks": [
+    {
+      "cascade_run_id": null,
+      "check_date": "2026-11-10",
+      "copied": 0,
+      "created_at": "2026-11-10T14:43:49+00:00",
+      "id": 1,
+      "new_session": 1,
+      "news_kind": "not_in_price",
+      "news_reason": "Donald Trump announced FBI investigation into Nvidia CEO Jensen Huang's alleged affair with a Chinese spy, raising national security concerns about one of the most critical US semiconductor companies at a time of heightened US-China tensions. This is a structural threat to the company's governance and regulatory standing that cannot be reflected in closed markets.",
+      "news_second_opinion": null,
+      "news_status": "ok",
+      "news_trigger": 1,
+      "overall_trigger_fired": 1,
+      "portfolio_mark": {
+        "as_of": "2026-11-09",
+        "benchmark_primary": 100000.0,
+        "benchmark_secondary": null,
+        "finalised": [],
+        "notes": [
+          "secondary benchmark unavailable: no short-gilt series"
+        ],
+        "riskfree": 100000.0,
+        "status": "marked",
+        "total_gbp": 10000.0,
+        "unpriced": []
+      },
+      "reconciliation": {
+        "as_of": "2026-11-09",
+        "broker": "t212_demo",
+        "broker_total_gbp": 10000.0,
+        "discrepancies": [],
+        "fills_matched": 0,
+        "ledger_total_gbp": 10000.0,
+        "notes": [],
+        "open_orders": 0,
+        "status": "clean"
+      },
+      "rule_triggers": [
+        {
+          "detail": "S&P 500 moved 2.35% in a session (threshold ±2.0%)",
+          "rule_name": "index_single_day",
+          "triggered": true,
+          "value": 2.3462568265193218
+        },
+        {
+          "detail": "S&P 500 moved 0.11% over 5 sessions (threshold ±4.0%)",
+          "rule_name": "index_cumulative_move",
+          "triggered": false,
+          "value": 0.11324209262322249
+        },
+        {
+          "detail": "VIX at 19.9 (threshold 28.0)",
+          "rule_name": "vix_level",
+          "triggered": false,
+          "value": 19.920000076293945
+        },
+        {
+          "detail": "VIX moved -22.3% in a session (threshold +25.0%)",
+          "rule_name": "vix_spike",
+          "triggered": false,
+          "value": -22.30889020872524
+        },
+        {
+          "detail": "GBP/USD moved -0.71% (threshold ±1.5%) — sterling return is materially exposed to this",
+          "rule_name": "gbpusd_move",
+          "triggered": false,
+          "value": -0.7107790698859029
+        },
+        {
+          "detail": "portfolio 0.0% from peak (threshold -10.0%) — advisory: forces a deliberation, never a sale",
+          "rule_name": "portfolio_drawdown",
+          "triggered": false,
+          "value": 0.0
+        },
+        {
+          "detail": "no held position has broken trend",
+          "rule_name": "position_momentum_broken",
+          "triggered": false,
+          "value": 0
+        },
+        {
+          "detail": "no scheduled macro event today",
+          "rule_name": "scheduled_macro_event",
+          "triggered": false,
+          "value": 0
+        },
+        {
+          "detail": "fiscal calendar ends 2026-10-28: extend house/data/calendar.yaml",
+          "rule_name": "calendar_coverage",
+          "triggered": false,
+          "value": 1
+        }
+      ],
+      "session_date": "2026-11-09"
+    }
+  ],
+  "corporate_actions": [],
+  "kind": "daily",
+  "made_at": "2026-11-11T03:30:06Z",
+  "marks": [
+    {
+      "benchmark_primary": 100000.0,
+      "benchmark_secondary": null,
+      "fx_bar": "2026-11-09",
+      "fx_gbpusd": 1.33604097366333,
+      "lines": [],
+      "marked_at": "2026-11-10T14:43:43.652194+00:00",
+      "notes": "secondary benchmark unavailable: no short-gilt series",
+      "status": "marked",
+      "total_gbp": 10000.0
+    },
+    {
+      "benchmark_primary": 100000.0,
+      "benchmark_secondary": null,
+      "fx_bar": "2026-11-09",
+      "fx_gbpusd": 1.33604097366333,
+      "lines": [],
+      "marked_at": "2026-11-11T03:30:06.473032+00:00",
+      "notes": "finalised: £10,000.00 -> £10,000.00; secondary benchmark unavailable: no short-gilt series",
+      "status": "final",
+      "total_gbp": 10000.0
+    }
+  ],
+  "news_scans": [
+    {
+      "agents": [
+        {
+          "agent_name": "news_scan",
+          "attempts": 1,
+          "cache_read_tokens": 0,
+          "cache_write_tokens": 0,
+          "context_digest": "9605422b78809008",
+          "context_sha256": "9605422b78809008dcddd1cb658e9fc7731738d2770a03826d62d8e8b3b1b6cd",
+          "created_at": "2026-11-10T14:43:49+00:00",
+          "error": null,
+          "input_tokens": 6852,
+          "layer": 0,
+          "model": "claude-haiku-4-5-20251001",
+          "output": {
+            "kind": "not_in_price",
+            "most_significant_headline": "Trump says FBI investigating Nvidia boss's affair with alleged Chinese spy",
+            "reason": "Donald Trump announced FBI investigation into Nvidia CEO Jensen Huang's alleged affair with a Chinese spy, raising national security concerns about one of the most critical US semiconductor companies at a time of heightened US-China tensions. This is a structural threat to the company's governance and regulatory standing that cannot be reflected in closed markets.",
+            "trigger_recommended": true,
+            "why_the_tape_cannot_show_it": "Regulatory investigation and potential national security implications for a systemically important tech company announced after US market close; tape has not yet opened to price this information."
+          },
+          "output_tokens": 225,
+          "prompt_digest": "2a58590919fe377b",
+          "prompt_sha256": "2a58590919fe377b335dc2a81938796835ad0bc6c41cbc8bf1b42e313aa217ac",
+          "prompt_version": "news_scan/1.11.0",
+          "search_calls": 0,
+          "status": "ok"
+        }
+      ],
+      "completed_at": "2026-11-10T14:43:49+00:00",
+      "notes": "layer 0 news scan",
+      "run_date": "2026-11-10",
+      "run_id": "run-2026-11-10-6c2d1e07",
+      "started_at": "2026-11-10T14:43:44+00:00",
+      "status": "completed"
+    }
+  ],
+  "next_session": "2026-11-10",
+  "notes": [],
+  "previous_sha256": "a80a950946912cb9e93fc616ae1fcdb2a22890d4264000e41629c987305e47d4",
+  "provisional_total_gbp": 10000.0,
+  "published_by": {
+    "app_version": "0.30.3",
+    "code_digest": "sha256:338c4cb76578ff305700a9b76612a0bd640ae2b41b71f9cb69a91e375a8134d0",
+    "options": {
+      "board_time": "12:00",
+      "broker": "t212_demo",
+      "cascade_interval_days": 7,
+      "cascade_time": "09:30",
+      "cascade_weekday": 5,
+      "enable_board": true,
+      "enable_cascade": true,
+      "enable_layer0": true,
+      "enable_public_record": true,
+      "execute_time": "15:30",
+      "layer0_time": "03:30",
+      "log_level": "info",
+      "public_record_backfill_before": "",
+      "public_record_repo": "thebiggfamily-svg/ai-investment-record",
+      "publish_interval_minutes": 30,
+      "resolve_time": "07:00",
+      "snapshot_dir": "/share/house-backups",
+      "snapshot_keep": 30,
+      "snapshot_time": "08:00",
+      "timezone": "Europe/London"
+    }
+  },
+  "reconciliations": [
+    {
+      "as_of": "2026-11-09",
+      "broker": "t212_demo",
+      "broker_lines": null,
+      "broker_total_gbp": 10000.0,
+      "discrepancies": [],
+      "fills_matched": 0,
+      "ledger_total_gbp": 10000.0,
+      "notes": null,
+      "open_orders": 0,
+      "reconciled_at": "2026-11-10T14:43:43.282350+00:00",
+      "statement_at": "2026-11-10T14:43:43.570693+00:00",
+      "status": "clean"
+    },
+    {
+      "as_of": "2026-11-09",
+      "broker": "t212_demo",
+      "broker_lines": null,
+      "broker_total_gbp": 10000.0,
+      "discrepancies": [],
+      "fills_matched": 0,
+      "ledger_total_gbp": 10000.0,
+      "notes": null,
+      "open_orders": 0,
+      "reconciled_at": "2026-11-10T15:15:29.788436+00:00",
+      "statement_at": "2026-11-10T15:15:30.057730+00:00",
+      "status": "clean"
+    }
+  ],
+  "rendered_at": "2026-11-11T03:30:29Z",
+  "schema_version": "1",
+  "seq": 4,
+  "session": "2026-11-09",
+  "source_key": "2026-11-09",
+  "valuation": {
+    "cash_gbp": 10000.0,
+    "cashflow_gbp": null,
+    "cashflow_note": null,
+    "costs_to_date": 0.0,
+    "equity_gbp": 0.0,
+    "finalised_at": "2026-11-11T03:30:06.420411+00:00",
+    "mark_state": "final",
+    "positions": [
+      {
+        "asset": "CASH",
+        "asset_class": "cash",
+        "avg_cost_gbp": 1.0,
+        "price_gbp": 1.0,
+        "units": 10000.0,
+        "value_gbp": 10000.0
+      }
+    ],
+    "risk_off_gbp": 0.0,
+    "total_gbp": 10000.0,
+    "valuation_date": "2026-11-09"
+  }
+}
