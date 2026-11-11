@@ -1,6 +1,6 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–2) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–3) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
 
@@ -10,17 +10,17 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 
 | asset | direction | planned | result | filled | price | cost | when |
 |---|---|---|---|---|---|---|---|
-| BEN | buy | £298.95 | awaiting the in-session pass |  |  |  |  |
-| BR | buy | £548.08 | awaiting the in-session pass |  |  |  |  |
-| CRL | buy | £448.43 | awaiting the in-session pass |  |  |  |  |
-| CSH2.L | buy | £779.22 | awaiting the in-session pass |  |  |  |  |
-| EXR | buy | £298.95 | awaiting the in-session pass |  |  |  |  |
-| FERG | buy | £498.26 | awaiting the in-session pass |  |  |  |  |
-| GWW | buy | £249.13 | awaiting the in-session pass |  |  |  |  |
-| HAS | buy | £279.02 | awaiting the in-session pass |  |  |  |  |
-| IDXX | buy | £348.78 | awaiting the in-session pass |  |  |  |  |
-| SGLN.L | buy | £779.22 | awaiting the in-session pass |  |  |  |  |
-| VUAG.L | buy | £5,454.55 | awaiting the in-session pass |  |  |  |  |
+| BEN | buy | £298.95 | filled, with 1 top-up(s) | £298.75 | £27.26 | £0.45 | 2026-11-10T16:13 |
+| BR | buy | £548.08 | filled, with 1 top-up(s) | £545.81 | £143.88 | £0.82 | 2026-11-10T16:13 |
+| CRL | buy | £448.43 | filled, with 1 top-up(s) | £446.90 | £260.08 | £0.67 | 2026-11-10T16:13 |
+| CSH2.L | buy | £779.22 | filled, with 1 top-up(s) | £778.18 | £5.04 | £0.01 | 2026-11-10T16:14 |
+| EXR | buy | £298.95 | filled, with 1 top-up(s) | £296.81 | £119.34 | £0.45 | 2026-11-10T16:13 |
+| FERG | buy | £498.26 | filled, with 1 top-up(s) | £502.86 | £193.58 | £0.76 | 2026-11-10T16:52 |
+| GWW | buy | £249.13 | filled, with 1 top-up(s) | £247.19 | £1,096.70 | £0.37 | 2026-11-10T16:14 |
+| HAS | buy | £279.02 | filled, with 1 top-up(s) | £279.11 | £90.06 | £0.42 | 2026-11-10T16:13 |
+| IDXX | buy | £348.78 | filled, with 1 top-up(s) | £346.25 | £518.01 | £0.52 | 2026-11-10T16:13 |
+| SGLN.L | buy | £779.22 | filled, with 1 top-up(s) | £778.53 | £58.76 | £0.00 | 2026-11-10T16:13 |
+| VUAG.L | buy | £5,454.55 | filled, with 1 top-up(s) | £5,445.05 | £108.94 | £0.00 | 2026-11-10T16:13 |
 
 ### run-2026-11-10-38603a9d
 
