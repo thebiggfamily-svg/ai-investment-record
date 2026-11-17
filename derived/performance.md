@@ -6,7 +6,7 @@ From the practice account's opening valuation on 2026-11-09 to 2026-11-13, 5 val
 
 | the house | benchmark | 60/40 | cash | max drawdown | costs paid |
 |---|---|---|---|---|---|
-| 0.81% | 1.16% | – | 0.04% | -0.53% | £4.47 |
+| 0.81% | 1.16% | 0.53% | 0.04% | -0.53% | £4.47 |
 
 Latest mark £10,080.78 (final, at closing prices); the broker's own valuation at the next night's check, £10,081.28, at its live prices, after-hours moves included.
 
@@ -18,11 +18,11 @@ Each return is measured from the opening valuation on 2026-11-09; "vs" is the ho
 
 | session | mark | the house | benchmark | 60/40 | vs benchmark | vs 60/40 |
 |---|---|---|---|---|---|---|
-| 2026-11-13 | £10,080.78 | +0.81% | +1.16% | – | -0.35pp | – |
-| 2026-11-12 | £10,127.55 | +1.28% | +1.21% | – | +0.06pp | – |
-| 2026-11-11 | £10,134.24 | +1.34% | +1.02% | – | +0.32pp | – |
-| 2026-11-10 | £10,006.85 | +0.07% | -0.98% | – | +1.05pp | – |
-| 2026-11-09 | £10,000.00 | +0.00% | +0.00% | – | +0.00pp | – |
+| 2026-11-13 | £10,080.78 | +0.81% | +1.16% | +0.53% | -0.35pp | +0.28pp |
+| 2026-11-12 | £10,127.55 | +1.28% | +1.21% | +0.57% | +0.06pp | +0.70pp |
+| 2026-11-11 | £10,134.24 | +1.34% | +1.02% | +0.47% | +0.32pp | +0.87pp |
+| 2026-11-10 | £10,006.85 | +0.07% | -0.98% | -0.69% | +1.05pp | +0.76pp |
+| 2026-11-09 | £10,000.00 | +0.00% | +0.00% | +0.00% | +0.00pp | +0.00pp |
 
 ## Month by month
 
@@ -30,7 +30,7 @@ Each month from the last valuation before its first day to its last, so no day f
 
 | month | the house | benchmark | 60/40 | vs benchmark | vs 60/40 | worst drawdown | mark at month end | equity at month end |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11 (from 09) (to 13) | +0.81% | +1.16% | – | -0.35pp | – | -0.53% | £10,080.78 | 84.49% |
+| 2026-11 (from 09) (to 13) | +0.81% | +1.16% | +0.53% | -0.35pp | +0.28pp | -0.53% | £10,080.78 | 84.49% |
 
 <details>
 <summary>Equity weight, session by session</summary>

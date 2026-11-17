@@ -6,7 +6,7 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 
 ### run-2026-11-17-e842069e
 
-[2026-11-17 · scheduled weekly · completed](../runs/2026/11/2026-11-17-weekly-e842069e.md) · risk-off
+[2026-11-17 · scheduled weekly · completed](../runs/2026/11/2026-11-17-weekly-e842069e.md) · equity 74.40%, risk-off 25.60%
 
 | asset | direction | planned | result | filled | price | cost | when |
 |---|---|---|---|---|---|---|---|
@@ -25,7 +25,7 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 
 ### run-2026-11-10-73583523
 
-[2026-11-10 · scheduled weekly · completed](../runs/2026/11/2026-11-10-weekly-73583523.md) · risk-off
+[2026-11-10 · scheduled weekly · completed](../runs/2026/11/2026-11-10-weekly-73583523.md) · equity 84.40%, risk-off 15.60%
 
 | asset | direction | planned | result | filled | price | cost | when |
 |---|---|---|---|---|---|---|---|
