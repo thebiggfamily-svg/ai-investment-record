@@ -1,6 +1,6 @@
 # Performance
 
-_Built from the published files (`seq` 4–9) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 4–9, with the correction in `seq` 11) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 From the practice account's opening valuation on 2026-11-09 to 2026-11-13, 5 valuations.
 
