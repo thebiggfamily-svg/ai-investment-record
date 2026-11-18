@@ -2,13 +2,15 @@
 
 _Built from the proof files under `ots/` and rebuilt whenever one changes. Not evidence itself: the proofs are._
 
-11 published events; 10 with every file anchored in a Bitcoin block, 1 still pending. A pending proof is upgraded once its calendar has put it in a block, usually within hours; `ots verify -f <file> ots/<file>.ots` checks one against Bitcoin.
+13 published events; 11 with every file anchored in a Bitcoin block, 2 still pending. A pending proof is upgraded once its calendar has put it in a block, usually within hours; `ots verify -f <file> ots/<file>.ots` checks one against Bitcoin.
 
 | event | files | proofs |
 |---|---|---|
 | [runs/2026/11/2026-11-17-weekly-e842069e](../runs/2026/11/2026-11-17-weekly-e842069e.md) | 2 | anchored, block 976,258 |
 | [runs/2026/11/2026-11-10-weekly-73583523](../runs/2026/11/2026-11-10-weekly-73583523.md) | 2 | anchored, block 975,319 |
 | [runs/2026/11/2026-11-10-weekly-38603a9d](../runs/2026/11/2026-11-10-weekly-38603a9d.md) | 2 | anchored, block 975,319 |
+| [outcomes/2026/11/2026-11-17](../outcomes/2026/11/2026-11-17.md) | 2 | pending (alice, bob, finney) |
+| [executions/2026/11/2026-11-17](../executions/2026/11/2026-11-17.md) | 2 | pending (alice, bob, finney) |
 | [executions/2026/11/2026-11-11](../executions/2026/11/2026-11-11.md) | 2 | anchored, block 975,496 |
 | [executions/2026/11/2026-11-10](../executions/2026/11/2026-11-10.md) | 2 | anchored, block 975,362 |
 | [daily/2026/11/2026-11-13](../daily/2026/11/2026-11-13.md) | 2 | anchored, block 976,216 |
@@ -16,4 +18,4 @@ _Built from the proof files under `ots/` and rebuilt whenever one changes. Not e
 | [daily/2026/11/2026-11-11](../daily/2026/11/2026-11-11.md) | 2 | anchored, block 975,631 |
 | [daily/2026/11/2026-11-10](../daily/2026/11/2026-11-10.md) | 2 | anchored, block 975,519 |
 | [daily/2026/11/2026-11-09](../daily/2026/11/2026-11-09.md) | 2 | anchored, block 975,385 |
-| [corrections/2026/11/2026-11-17-daily-2026-11-09-392476d7](../corrections/2026/11/2026-11-17-daily-2026-11-09-392476d7.md) | 2 | pending (alice, bob, finney) |
+| [corrections/2026/11/2026-11-17-daily-2026-11-09-392476d7](../corrections/2026/11/2026-11-17-daily-2026-11-09-392476d7.md) | 2 | anchored, block 976,299 |
