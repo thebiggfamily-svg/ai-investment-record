@@ -1,0 +1,55 @@
+{
+  "assumptions": [],
+  "backfill": false,
+  "day": "2026-11-19",
+  "kind": "outcomes",
+  "layer0": [
+    {
+      "cascade_run_id": null,
+      "check_date": "2026-11-12",
+      "drawdown_pct": -2.5274392604089146,
+      "index_move_pct": 1.9186248490601354,
+      "index_range_pct": 4.038298012493535,
+      "outcome_resolved_at": "2026-11-19T07:00:53+00:00",
+      "outcome_window": 5,
+      "overall_trigger_fired": 0,
+      "positioning_changed": null,
+      "regime": "trend_flat/vol_normal",
+      "session_date": "2026-11-11",
+      "vix_peak": 25.459999084472656
+    }
+  ],
+  "made_at": "2026-11-19T07:00:53Z",
+  "predictions": [],
+  "previous_sha256": "44236b22d7e65c89a55def23f82e609943c326e31ad05d9d3c869e1571e23f11",
+  "published_by": {
+    "app_version": "0.30.5",
+    "code_digest": "sha256:40225e8cb98e15f2633d11871e2bfab2cde1e47d8b9850c96c58b16089e8ec07",
+    "options": {
+      "board_time": "12:00",
+      "broker": "t212_demo",
+      "cascade_interval_days": 7,
+      "cascade_time": "09:30",
+      "cascade_weekday": 5,
+      "enable_board": true,
+      "enable_cascade": true,
+      "enable_layer0": true,
+      "enable_public_record": true,
+      "execute_time": "15:30",
+      "layer0_time": "03:30",
+      "log_level": "info",
+      "public_record_backfill_before": "",
+      "public_record_repo": "thebiggfamily-svg/ai-investment-record",
+      "publish_interval_minutes": 30,
+      "resolve_time": "07:00",
+      "snapshot_dir": "/share/house-backups",
+      "snapshot_keep": 30,
+      "snapshot_time": "08:00",
+      "timezone": "Europe/London"
+    }
+  },
+  "rendered_at": "2026-11-20T00:05:03Z",
+  "schema_version": "1",
+  "seq": 18,
+  "source_key": "2026-11-19"
+}
