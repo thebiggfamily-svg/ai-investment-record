@@ -2,11 +2,12 @@
 
 _Built from the proof files under `ots/` and rebuilt whenever one changes. Not evidence itself: the proofs are._
 
-20 published events; 20 with every file anchored in a Bitcoin block, 0 still pending. A pending proof is upgraded once its calendar has put it in a block, usually within hours; `ots verify -f <file> ots/<file>.ots` checks one against Bitcoin.
+21 published events; 20 with every file anchored in a Bitcoin block, 1 still pending. A pending proof is upgraded once its calendar has put it in a block, usually within hours; `ots verify -f <file> ots/<file>.ots` checks one against Bitcoin.
 
 | event | files | proofs |
 |---|---|---|
 | [runs/2026/11/2026-11-20-trigger-7237b2fe](../runs/2026/11/2026-11-20-trigger-7237b2fe.md) | 2 | anchored, block 976,682 |
+| [runs/2026/11/2026-11-20-manual-a87b76d8](../runs/2026/11/2026-11-20-manual-a87b76d8.md) | 2 | pending (alice, bob, finney) |
 | [runs/2026/11/2026-11-17-weekly-e842069e](../runs/2026/11/2026-11-17-weekly-e842069e.md) | 2 | anchored, block 976,258 |
 | [runs/2026/11/2026-11-10-weekly-73583523](../runs/2026/11/2026-11-10-weekly-73583523.md) | 2 | anchored, block 975,319 |
 | [runs/2026/11/2026-11-10-weekly-38603a9d](../runs/2026/11/2026-11-10-weekly-38603a9d.md) | 2 | anchored, block 975,319 |
