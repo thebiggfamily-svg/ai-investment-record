@@ -1,8 +1,16 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–16) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–20) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
+
+### run-2026-11-20-7237b2fe
+
+[2026-11-20 · out of cycle trigger · failed](../runs/2026/11/2026-11-20-trigger-7237b2fe.md)
+
+_essential agent cio failed: your weights exceed the CRO's caps, counted in Python on the weights the house will buy: Health Care: 37% of the stock book against the CRO's cap of 35% (CRL 2.20%, IDXX 2.00%). Re-weight within each cap, or keep the weights and set cro_override true with a cro_override_justification that names each cap you are overriding and why the CRO is wrong about it this week._
+
+_No trades._
 
 ### run-2026-11-17-e842069e
 
