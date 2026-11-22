@@ -1,6 +1,6 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–25) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–26) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
 
@@ -10,15 +10,15 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 
 | asset | direction | planned | result | filled | price | cost | when |
 |---|---|---|---|---|---|---|---|
-| SGLN.L | sell | £180.02 | awaiting the in-session pass |  |  |  |  |
-| VUAG.L | sell | £1,382.29 | awaiting the in-session pass |  |  |  |  |
-| BEN | sell | £197.31 | awaiting the in-session pass |  |  |  |  |
-| BDX | buy | £196.38 | awaiting the in-session pass |  |  |  |  |
-| BR | buy | £71.58 | awaiting the in-session pass |  |  |  |  |
-| CSH2.L | buy | £231.24 | awaiting the in-session pass |  |  |  |  |
-| GLTL.L | buy | £672.80 | awaiting the in-session pass |  |  |  |  |
-| INXG.L | buy | £672.09 | awaiting the in-session pass |  |  |  |  |
-| VLTO | buy | £42.99 | awaiting the in-session pass |  |  |  |  |
+| SGLN.L | sell | £180.02 | waiting to be sent |  |  |  |  |
+| VUAG.L | sell | £1,382.29 | waiting to be sent |  |  |  |  |
+| BEN | sell | £197.31 | waiting to be sent |  |  |  |  |
+| BDX | buy | £196.38 | waiting to be sent |  |  |  |  |
+| BR | buy | £71.58 | waiting to be sent |  |  |  |  |
+| CSH2.L | buy | £231.24 | waiting to be sent |  |  |  |  |
+| GLTL.L | buy | £672.80 | waiting to be sent |  |  |  |  |
+| INXG.L | buy | £672.09 | waiting to be sent |  |  |  |  |
+| VLTO | buy | £42.99 | waiting to be sent |  |  |  |  |
 
 ### run-2026-11-20-a87b76d8
 
@@ -34,10 +34,10 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 | FERG | sell | £262.60 | filled | £261.34 | £187.27 | £0.39 | 2026-11-20T15:30 |
 | CMOD.L | sell | £776.64 | filled | £769.71 | £24.21 | £1.15 | 2026-11-20T15:30 |
 | EXR | buy | £48.89 | filled | £35.99 | £120.73 | £0.05 | 2026-11-20T15:30 |
-| GLTL.L | buy | £477.57 | sent, not yet filled |  |  |  |  |
+| GLTL.L | buy | £477.57 | filled | £405.15 | £33.31 | £0.00 | 2026-11-20T15:30 |
 | HAS | buy | £55.20 | filled | £43.10 | £87.85 | £0.06 | 2026-11-20T15:30 |
-| IDXX | buy | £48.47 | sent, not yet filled |  |  |  |  |
-| INXG.L | buy | £477.57 | sent, not yet filled |  |  |  |  |
+| IDXX | buy | £48.47 | filled | £37.59 | £525.73 | £0.06 | 2026-11-20T15:31 |
+| INXG.L | buy | £477.57 | filled | £404.31 | £10.52 | £0.00 | 2026-11-20T15:31 |
 | SGLN.L | buy | £1,127.58 | filled | £968.47 | £52.33 | £0.00 | 2026-11-20T15:30 |
 | VUAG.L | buy | £226.25 | filled | £233.49 | £105.08 | £0.00 | 2026-11-20T15:30 |
 
