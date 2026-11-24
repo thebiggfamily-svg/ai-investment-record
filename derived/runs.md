@@ -1,6 +1,6 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–26) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–28) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
 
@@ -10,15 +10,15 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 
 | asset | direction | planned | result | filled | price | cost | when |
 |---|---|---|---|---|---|---|---|
-| SGLN.L | sell | £180.02 | waiting to be sent |  |  |  |  |
-| VUAG.L | sell | £1,382.29 | waiting to be sent |  |  |  |  |
-| BEN | sell | £197.31 | waiting to be sent |  |  |  |  |
-| BDX | buy | £196.38 | waiting to be sent |  |  |  |  |
-| BR | buy | £71.58 | waiting to be sent |  |  |  |  |
-| CSH2.L | buy | £231.24 | waiting to be sent |  |  |  |  |
-| GLTL.L | buy | £672.80 | waiting to be sent |  |  |  |  |
-| INXG.L | buy | £672.09 | waiting to be sent |  |  |  |  |
-| VLTO | buy | £42.99 | waiting to be sent |  |  |  |  |
+| SGLN.L | sell | £180.02 | filled | £174.54 | £54.68 | £0.00 | 2026-11-23T15:30 |
+| VUAG.L | sell | £1,382.29 | filled | £1,363.80 | £108.16 | £0.00 | 2026-11-23T15:30 |
+| BEN | sell | £197.31 | filled | £208.35 | £25.85 | £0.31 | 2026-11-23T15:30 |
+| BDX | buy | £196.38 | filled | £163.23 | £164.33 | £0.24 | 2026-11-23T15:30 |
+| BR | buy | £71.58 | filled | £60.65 | £140.23 | £0.09 | 2026-11-23T15:30 |
+| CSH2.L | buy | £231.24 | sent, not yet filled |  |  |  |  |
+| GLTL.L | buy | £672.80 | filled | £553.89 | £33.48 | £0.00 | 2026-11-23T15:30 |
+| INXG.L | buy | £672.09 | filled | £556.51 | £10.50 | £0.00 | 2026-11-23T15:30 |
+| VLTO | buy | £42.99 | sent, not yet filled |  |  |  |  |
 
 ### run-2026-11-20-a87b76d8
 
