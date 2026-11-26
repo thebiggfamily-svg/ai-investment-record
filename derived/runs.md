@@ -1,6 +1,6 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–32) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–35) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
 
@@ -17,8 +17,8 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 | INXG.L | sell | £188.28 | filled | £185.69 | £10.50 | £0.00 | 2026-11-24T15:36 |
 | SGLN.L | sell | £324.77 | filled | £330.26 | £53.08 | £0.00 | 2026-11-24T15:30 |
 | BDX | buy | £79.20 | filled | £71.24 | £168.54 | £0.11 | 2026-11-24T15:43 |
-| VLTO | buy | £23.58 | sent, not yet filled |  |  |  |  |
-| VUAG.L | buy | £1,235.96 | filled | £1,115.27 | £105.96 | £0.00 | 2026-11-24T15:43 |
+| VLTO | buy | £23.58 | filled | £21.19 | £91.18 | £0.03 | 2026-11-24T15:43 |
+| VUAG.L | buy | £1,235.96 | filled, with 1 top-up(s) | £1,175.54 | £104.02 | £0.00 | 2026-11-25T15:31 |
 
 ### run-2026-11-21-bac5742b
 
