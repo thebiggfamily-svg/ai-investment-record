@@ -1,6 +1,6 @@
 # Scoreboard
 
-_Built from the published files (`seq` 1–34, with the correction in `seq` 11) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–36, with the correction in `seq` 11) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each call against its naive baseline — the random walk for a level, the commonest class for a direction, the index for a stock — never against zero. Fewer than 20 resolved calls in a cell is too few to read.
 
@@ -50,7 +50,7 @@ Each call against its naive baseline — the random walk for a level, the common
 
 | checks | fired | cascades caused | changed the book |
 |---|---|---|---|
-| 15 | 4 | 3 | 0 |
+| 16 | 4 | 3 | 0 |
 
 ## Board amendments
 
