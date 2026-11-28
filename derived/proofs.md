@@ -2,7 +2,7 @@
 
 _Built from the proof files under `ots/` and rebuilt whenever one changes. Not evidence itself: the proofs are._
 
-41 published events; 39 with every file anchored in a Bitcoin block, 2 still pending. A pending proof is upgraded once its calendar has put it in a block, usually within hours; `ots verify -f <file> ots/<file>.ots` checks one against Bitcoin.
+42 published events; 41 with every file anchored in a Bitcoin block, 1 still pending. A pending proof is upgraded once its calendar has put it in a block, usually within hours; `ots verify -f <file> ots/<file>.ots` checks one against Bitcoin.
 
 | event | files | proofs |
 |---|---|---|
@@ -14,7 +14,7 @@ _Built from the proof files under `ots/` and rebuilt whenever one changes. Not e
 | [runs/2026/11/2026-11-17-weekly-e842069e](../runs/2026/11/2026-11-17-weekly-e842069e.md) | 2 | anchored, block 976,258 |
 | [runs/2026/11/2026-11-10-weekly-73583523](../runs/2026/11/2026-11-10-weekly-73583523.md) | 2 | anchored, block 975,319 |
 | [runs/2026/11/2026-11-10-weekly-38603a9d](../runs/2026/11/2026-11-10-weekly-38603a9d.md) | 2 | anchored, block 975,319 |
-| [outcomes/2026/11/2026-11-27](../outcomes/2026/11/2026-11-27.md) | 2 | pending (alice, bob, finney) |
+| [outcomes/2026/11/2026-11-27](../outcomes/2026/11/2026-11-27.md) | 2 | anchored, block 977,871 |
 | [outcomes/2026/11/2026-11-26](../outcomes/2026/11/2026-11-26.md) | 2 | anchored, block 977,735 |
 | [outcomes/2026/11/2026-11-25](../outcomes/2026/11/2026-11-25.md) | 2 | anchored, block 977,597 |
 | [outcomes/2026/11/2026-11-24](../outcomes/2026/11/2026-11-24.md) | 2 | anchored, block 977,439 |
@@ -23,7 +23,7 @@ _Built from the proof files under `ots/` and rebuilt whenever one changes. Not e
 | [outcomes/2026/11/2026-11-19](../outcomes/2026/11/2026-11-19.md) | 2 | anchored, block 976,658 |
 | [outcomes/2026/11/2026-11-18](../outcomes/2026/11/2026-11-18.md) | 2 | anchored, block 976,507 |
 | [outcomes/2026/11/2026-11-17](../outcomes/2026/11/2026-11-17.md) | 2 | anchored, block 976,350 |
-| [executions/2026/11/2026-11-27](../executions/2026/11/2026-11-27.md) | 2 | pending (alice, bob, finney) |
+| [executions/2026/11/2026-11-27](../executions/2026/11/2026-11-27.md) | 2 | anchored, block 977,871 |
 | [executions/2026/11/2026-11-26](../executions/2026/11/2026-11-26.md) | 2 | anchored, block 977,735 |
 | [executions/2026/11/2026-11-25](../executions/2026/11/2026-11-25.md) | 2 | anchored, block 977,597 |
 | [executions/2026/11/2026-11-24](../executions/2026/11/2026-11-24.md) | 2 | anchored, block 977,439 |
@@ -34,6 +34,7 @@ _Built from the proof files under `ots/` and rebuilt whenever one changes. Not e
 | [executions/2026/11/2026-11-17](../executions/2026/11/2026-11-17.md) | 2 | anchored, block 976,350 |
 | [executions/2026/11/2026-11-11](../executions/2026/11/2026-11-11.md) | 2 | anchored, block 975,496 |
 | [executions/2026/11/2026-11-10](../executions/2026/11/2026-11-10.md) | 2 | anchored, block 975,362 |
+| [daily/2026/11/2026-11-25](../daily/2026/11/2026-11-25.md) | 2 | pending (alice, bob, finney) |
 | [daily/2026/11/2026-11-24](../daily/2026/11/2026-11-24.md) | 2 | anchored, block 977,621 |
 | [daily/2026/11/2026-11-23](../daily/2026/11/2026-11-23.md) | 2 | anchored, block 977,462 |
 | [daily/2026/11/2026-11-20](../daily/2026/11/2026-11-20.md) | 2 | anchored, block 977,318 |
