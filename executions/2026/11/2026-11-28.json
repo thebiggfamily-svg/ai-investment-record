@@ -1,0 +1,68 @@
+{
+  "backfill": false,
+  "changes": [
+    {
+      "asset": "BDX",
+      "asset_class": "stock",
+      "broker": "t212_demo",
+      "cost_gbp": 0.03999998115854808,
+      "decided_gross_gbp": 25.682926294827766,
+      "direction": "buy",
+      "error": null,
+      "event": "update",
+      "fees": {
+        "CURRENCY_CONVERSION_FEE": 0.04
+      },
+      "filled_at": "2026-11-27T15:30:47+00:00",
+      "fx_rate": 1.31093951,
+      "gross_gbp": 29.030000018841452,
+      "intended_units": 0.17263268017828629,
+      "logged_at": "2026-11-28T03:30:38.277Z",
+      "price_gbp": 168.1923523687222,
+      "price_local": 220.49,
+      "reason": "Largest weight and the only holding whose qualifying metric has improved since entry (15.3 to 18.6). Four assessors positive, 4/4 beats, Dec 10 Investor Day inside the window, at a 52-week high leading the strongest sector. The caveat I carry is 0q revisions at -8 with 9 of 9 cutting and only ~2.2% implied upside to target, which keeps the median at a modest outperform rather than higher.",
+      "run_id": "run-2026-11-26-1423bb96",
+      "status": "filled",
+      "submitted_at": "2026-11-27T15:30:42.050000+00:00",
+      "target_pct": 0.027,
+      "trade_date": "2026-11-27",
+      "trade_id": 78,
+      "units": 0.1726
+    }
+  ],
+  "day": "2026-11-28",
+  "kind": "execution",
+  "made_at": "2026-11-28T03:30:38Z",
+  "notes": [],
+  "previous_sha256": "2cf5fd0dc9d97f5ed724939f85123e4395f3d2d0035b55a4cb9c28ee6ec0c6fa",
+  "published_by": {
+    "app_version": "0.30.10",
+    "code_digest": "sha256:571cccd4bb3797e397935828f0fe7b14886c1de3c8972c81f19209732d661610",
+    "options": {
+      "board_time": "12:00",
+      "broker": "t212_demo",
+      "cascade_interval_days": 7,
+      "cascade_time": "09:30",
+      "cascade_weekday": 5,
+      "enable_board": true,
+      "enable_cascade": true,
+      "enable_layer0": true,
+      "enable_public_record": true,
+      "execute_time": "15:30",
+      "layer0_time": "03:30",
+      "log_level": "info",
+      "public_record_backfill_before": "",
+      "public_record_repo": "thebiggfamily-svg/ai-investment-record",
+      "publish_interval_minutes": 30,
+      "resolve_time": "07:00",
+      "snapshot_dir": "/share/house-backups",
+      "snapshot_keep": 30,
+      "snapshot_time": "08:00",
+      "timezone": "Europe/London"
+    }
+  },
+  "rendered_at": "2026-11-29T00:05:57Z",
+  "schema_version": "1",
+  "seq": 43,
+  "source_key": "2026-11-28"
+}
