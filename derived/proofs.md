@@ -2,11 +2,11 @@
 
 _Built from the proof files under `ots/` and rebuilt whenever one changes. Not evidence itself: the proofs are._
 
-46 published events; 44 with every file anchored in a Bitcoin block, 2 still pending. A pending proof is upgraded once its calendar has put it in a block, usually within hours; `ots verify -f <file> ots/<file>.ots` checks one against Bitcoin.
+46 published events; 46 with every file anchored in a Bitcoin block, 0 still pending. A pending proof is upgraded once its calendar has put it in a block, usually within hours; `ots verify -f <file> ots/<file>.ots` checks one against Bitcoin.
 
 | event | files | proofs |
 |---|---|---|
-| [runs/2026/12/2026-12-01-trigger-446e1ca7](../runs/2026/12/2026-12-01-trigger-446e1ca7.md) | 2 | pending (alice, bob, finney) |
+| [runs/2026/12/2026-12-01-trigger-446e1ca7](../runs/2026/12/2026-12-01-trigger-446e1ca7.md) | 2 | anchored, block 978,278 |
 | [runs/2026/11/2026-11-26-trigger-1423bb96](../runs/2026/11/2026-11-26-trigger-1423bb96.md) | 2 | anchored, block 977,628 |
 | [runs/2026/11/2026-11-24-trigger-9f951c36](../runs/2026/11/2026-11-24-trigger-9f951c36.md) | 2 | anchored, block 977,319 |
 | [runs/2026/11/2026-11-21-trigger-bac5742b](../runs/2026/11/2026-11-21-trigger-bac5742b.md) | 2 | anchored, block 976,839 |
@@ -37,7 +37,7 @@ _Built from the proof files under `ots/` and rebuilt whenever one changes. Not e
 | [executions/2026/11/2026-11-17](../executions/2026/11/2026-11-17.md) | 2 | anchored, block 976,350 |
 | [executions/2026/11/2026-11-11](../executions/2026/11/2026-11-11.md) | 2 | anchored, block 975,496 |
 | [executions/2026/11/2026-11-10](../executions/2026/11/2026-11-10.md) | 2 | anchored, block 975,362 |
-| [daily/2026/11/2026-11-27](../daily/2026/11/2026-11-27.md) | 2 | pending (alice, bob, finney) |
+| [daily/2026/11/2026-11-27](../daily/2026/11/2026-11-27.md) | 2 | anchored, block 978,278 |
 | [daily/2026/11/2026-11-25](../daily/2026/11/2026-11-25.md) | 2 | anchored, block 977,889 |
 | [daily/2026/11/2026-11-24](../daily/2026/11/2026-11-24.md) | 2 | anchored, block 977,621 |
 | [daily/2026/11/2026-11-23](../daily/2026/11/2026-11-23.md) | 2 | anchored, block 977,462 |
