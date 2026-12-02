@@ -1,0 +1,737 @@
+{
+  "backfill": false,
+  "benchmark_base_gbp": 100000.0,
+  "benchmarks": {
+    "primary": 99329.17194357816,
+    "riskfree": 100230.21948316446,
+    "secondary": 99600.67668443186
+  },
+  "checks": [
+    {
+      "cascade_run_id": "run-2026-12-01-446e1ca7",
+      "check_date": "2026-12-01",
+      "copied": 0,
+      "created_at": "2026-12-01T03:31:20+00:00",
+      "id": 22,
+      "new_session": 1,
+      "news_kind": "market_move",
+      "news_reason": "The S&P 500 has moved 6.29% over 5 sessions, exceeding the 4.0% cumulative threshold and already triggering index_cumulative_move. This is a market repricing event now in prices. No watchlist name has moved beyond its volatility band. No company-specific or structural news about names on the house's list that would change the ownership case. The market has reacted; numeric rules are firing.",
+      "news_second_opinion": null,
+      "news_status": "ok",
+      "news_trigger": 0,
+      "overall_trigger_fired": 1,
+      "portfolio_mark": {
+        "as_of": "2026-11-30",
+        "benchmark_primary": 99329.17194357816,
+        "benchmark_secondary": 99600.67668443186,
+        "finalised": [
+          {
+            "from_gbp": 9861.87,
+            "session": "2026-11-27",
+            "status": "final",
+            "to_gbp": 9908.55,
+            "waiting": []
+          }
+        ],
+        "notes": [
+          "priced from a close before 2026-11-30: CSH2.L (2026-11-27), SGLN.L (2026-11-27), VUAG.L (2026-11-27), INXG.L (2026-11-27), GLTL.L (2026-11-27)"
+        ],
+        "riskfree": 100230.21948316446,
+        "status": "marked",
+        "total_gbp": 9907.27,
+        "unpriced": []
+      },
+      "reconciliation": {
+        "as_of": "2026-11-30",
+        "broker": "t212_demo",
+        "broker_total_gbp": 9990.06,
+        "discrepancies": [],
+        "fills_matched": 0,
+        "ledger_total_gbp": 9990.04,
+        "notes": [],
+        "open_orders": 0,
+        "status": "clean"
+      },
+      "rule_triggers": [
+        {
+          "detail": "S&P 500 moved 0.65% in a session (threshold ±2.0%)",
+          "rule_name": "index_single_day",
+          "triggered": false,
+          "value": 0.6473423680819268
+        },
+        {
+          "detail": "S&P 500 moved 6.29% over 5 sessions (threshold ±4.0%)",
+          "rule_name": "index_cumulative_move",
+          "triggered": true,
+          "value": 6.2853158093363115
+        },
+        {
+          "detail": "VIX at 22.0 (threshold 28.0)",
+          "rule_name": "vix_level",
+          "triggered": false,
+          "value": 21.959999084472656
+        },
+        {
+          "detail": "VIX moved -7.8% in a session (threshold +25.0%)",
+          "rule_name": "vix_spike",
+          "triggered": false,
+          "value": -7.76984637952618
+        },
+        {
+          "detail": "GBP/USD moved -0.02% (threshold ±1.5%) — sterling return is materially exposed to this",
+          "rule_name": "gbpusd_move",
+          "triggered": false,
+          "value": -0.017409820904545903
+        },
+        {
+          "detail": "no watchlist name moved beyond its own band (3.5σ of trailing volatility, floor ±8.0%; today ±8.0% to ±15.1%)",
+          "rule_name": "watchlist_single_day",
+          "triggered": false,
+          "value": 0
+        },
+        {
+          "detail": "no held name moved beyond its own band (3.5σ of trailing volatility, floor ±8.0%; today ±8.0% to ±8.0%)",
+          "rule_name": "held_single_day",
+          "triggered": false,
+          "value": 0
+        },
+        {
+          "detail": "portfolio -2.2% from peak (threshold -10.0%) — advisory: forces a deliberation, never a sale",
+          "rule_name": "portfolio_drawdown",
+          "triggered": false,
+          "value": -2.239651227850581
+        },
+        {
+          "detail": "no held position has broken trend",
+          "rule_name": "position_momentum_broken",
+          "triggered": false,
+          "value": 0
+        },
+        {
+          "detail": "no scheduled macro event today",
+          "rule_name": "scheduled_macro_event",
+          "triggered": false,
+          "value": 0
+        },
+        {
+          "detail": "fiscal calendar ends 2026-10-28: extend house/data/calendar.yaml",
+          "rule_name": "calendar_coverage",
+          "triggered": false,
+          "value": 1
+        }
+      ],
+      "session_date": "2026-11-30"
+    }
+  ],
+  "corporate_actions": [],
+  "kind": "daily",
+  "made_at": "2026-12-02T03:30:43Z",
+  "marks": [
+    {
+      "benchmark_primary": 99329.17194357816,
+      "benchmark_secondary": 99600.67668443186,
+      "fx_bar": "2026-11-30",
+      "fx_gbpusd": 1.3096497058868408,
+      "lines": [
+        {
+          "asset": "BR",
+          "bar_date": "2026-11-30",
+          "close_local": 184.6999969482422,
+          "price_gbp": 141.030076,
+          "units": 1.8232,
+          "value_gbp": 257.13
+        },
+        {
+          "asset": "CRL",
+          "bar_date": "2026-11-30",
+          "close_local": 346.6400146484375,
+          "price_gbp": 264.681474,
+          "units": 0.8963,
+          "value_gbp": 237.23
+        },
+        {
+          "asset": "CSH2.L",
+          "bar_date": "2026-11-27",
+          "close_local": 505.20001220703125,
+          "price_gbp": 5.052,
+          "units": 122.82,
+          "value_gbp": 620.49
+        },
+        {
+          "asset": "EXR",
+          "bar_date": "2026-11-30",
+          "close_local": 159.75,
+          "price_gbp": 121.979182,
+          "units": 1.9575,
+          "value_gbp": 238.77
+        },
+        {
+          "asset": "IDXX",
+          "bar_date": "2026-11-30",
+          "close_local": 709.239990234375,
+          "price_gbp": 541.549383,
+          "units": 0.4335,
+          "value_gbp": 234.76
+        },
+        {
+          "asset": "SGLN.L",
+          "bar_date": "2026-11-27",
+          "close_local": 5368.0,
+          "price_gbp": 53.68,
+          "units": 17.522,
+          "value_gbp": 940.58
+        },
+        {
+          "asset": "HAS",
+          "bar_date": "2026-11-30",
+          "close_local": 112.05999755859375,
+          "price_gbp": 85.564863,
+          "units": 2.3976,
+          "value_gbp": 205.15
+        },
+        {
+          "asset": "VUAG.L",
+          "bar_date": "2026-11-27",
+          "close_local": 107.63999938964844,
+          "price_gbp": 107.639999,
+          "units": 44.9497,
+          "value_gbp": 4838.39
+        },
+        {
+          "asset": "VLTO",
+          "bar_date": "2026-11-30",
+          "close_local": 119.08999633789062,
+          "price_gbp": 90.93271,
+          "units": 2.7779,
+          "value_gbp": 252.6
+        },
+        {
+          "asset": "INXG.L",
+          "bar_date": "2026-11-27",
+          "close_local": 10.486000061035156,
+          "price_gbp": 10.486,
+          "units": 73.731,
+          "value_gbp": 773.14
+        },
+        {
+          "asset": "GLTL.L",
+          "bar_date": "2026-11-27",
+          "close_local": 33.540000915527344,
+          "price_gbp": 33.540001,
+          "units": 23.114,
+          "value_gbp": 775.24
+        },
+        {
+          "asset": "BDX",
+          "bar_date": "2026-11-30",
+          "close_local": 216.7899932861328,
+          "price_gbp": 165.532808,
+          "units": 1.5886,
+          "value_gbp": 262.97
+        }
+      ],
+      "marked_at": "2026-12-01T03:30:55.119138+00:00",
+      "notes": "priced from a close before 2026-11-30: CSH2.L (2026-11-27), SGLN.L (2026-11-27), VUAG.L (2026-11-27), INXG.L (2026-11-27), GLTL.L (2026-11-27)",
+      "status": "marked",
+      "total_gbp": 9907.270986739453
+    },
+    {
+      "benchmark_primary": 99329.17194357816,
+      "benchmark_secondary": 99600.67668443186,
+      "fx_bar": "2026-11-30",
+      "fx_gbpusd": 1.3096497058868408,
+      "lines": [
+        {
+          "asset": "BR",
+          "bar_date": "2026-11-30",
+          "close_local": 184.6999969482422,
+          "price_gbp": 141.030076,
+          "units": 1.8232,
+          "value_gbp": 257.13
+        },
+        {
+          "asset": "CRL",
+          "bar_date": "2026-11-30",
+          "close_local": 346.6400146484375,
+          "price_gbp": 264.681474,
+          "units": 0.8963,
+          "value_gbp": 237.23
+        },
+        {
+          "asset": "CSH2.L",
+          "bar_date": "2026-11-30",
+          "close_local": 505.1000061035156,
+          "price_gbp": 5.051,
+          "units": 122.82,
+          "value_gbp": 620.36
+        },
+        {
+          "asset": "EXR",
+          "bar_date": "2026-11-30",
+          "close_local": 159.75,
+          "price_gbp": 121.979182,
+          "units": 1.9575,
+          "value_gbp": 238.77
+        },
+        {
+          "asset": "IDXX",
+          "bar_date": "2026-11-30",
+          "close_local": 709.239990234375,
+          "price_gbp": 541.549383,
+          "units": 0.4335,
+          "value_gbp": 234.76
+        },
+        {
+          "asset": "SGLN.L",
+          "bar_date": "2026-11-30",
+          "close_local": 5405.0,
+          "price_gbp": 54.05,
+          "units": 17.522,
+          "value_gbp": 947.06
+        },
+        {
+          "asset": "HAS",
+          "bar_date": "2026-11-30",
+          "close_local": 112.05999755859375,
+          "price_gbp": 85.564863,
+          "units": 2.3976,
+          "value_gbp": 205.15
+        },
+        {
+          "asset": "VUAG.L",
+          "bar_date": "2026-11-30",
+          "close_local": 109.08000183105469,
+          "price_gbp": 109.080002,
+          "units": 44.9497,
+          "value_gbp": 4903.11
+        },
+        {
+          "asset": "VLTO",
+          "bar_date": "2026-11-30",
+          "close_local": 119.08999633789062,
+          "price_gbp": 90.93271,
+          "units": 2.7779,
+          "value_gbp": 252.6
+        },
+        {
+          "asset": "INXG.L",
+          "bar_date": "2026-11-30",
+          "close_local": 10.501999855041504,
+          "price_gbp": 10.502,
+          "units": 73.731,
+          "value_gbp": 774.32
+        },
+        {
+          "asset": "GLTL.L",
+          "bar_date": "2026-11-30",
+          "close_local": 33.650001525878906,
+          "price_gbp": 33.650002,
+          "units": 23.114,
+          "value_gbp": 777.79
+        },
+        {
+          "asset": "BDX",
+          "bar_date": "2026-11-30",
+          "close_local": 216.7899932861328,
+          "price_gbp": 165.532808,
+          "units": 1.5886,
+          "value_gbp": 262.97
+        }
+      ],
+      "marked_at": "2026-12-02T03:30:43.396710+00:00",
+      "notes": "finalised: £9,907.27 -> £9,982.08",
+      "status": "final",
+      "total_gbp": 9982.081245009107
+    }
+  ],
+  "news_scans": [
+    {
+      "agents": [
+        {
+          "agent_name": "news_scan",
+          "attempts": 1,
+          "cache_read_tokens": 0,
+          "cache_write_tokens": 0,
+          "context_digest": "6df881c1b4ab889f",
+          "context_sha256": "6df881c1b4ab889fe1aee58d7c883d2ae0af2e0c5aa252500c95b582005a9641",
+          "created_at": "2026-12-01T03:31:20+00:00",
+          "error": null,
+          "input_tokens": 14566,
+          "layer": 0,
+          "model": "claude-haiku-4-5-20251001",
+          "output": {
+            "kind": "market_move",
+            "most_significant_headline": null,
+            "reason": "The S&P 500 has moved 6.29% over 5 sessions, exceeding the 4.0% cumulative threshold and already triggering index_cumulative_move. This is a market repricing event now in prices. No watchlist name has moved beyond its volatility band. No company-specific or structural news about names on the house's list that would change the ownership case. The market has reacted; numeric rules are firing.",
+            "trigger_recommended": false,
+            "why_the_tape_cannot_show_it": null
+          },
+          "output_tokens": 214,
+          "prompt_digest": "2a58590919fe377b",
+          "prompt_sha256": "2a58590919fe377b335dc2a81938796835ad0bc6c41cbc8bf1b42e313aa217ac",
+          "prompt_version": "news_scan/1.11.0",
+          "search_calls": 0,
+          "status": "ok"
+        }
+      ],
+      "completed_at": "2026-12-01T03:31:20+00:00",
+      "notes": "layer 0 news scan",
+      "run_date": "2026-12-01",
+      "run_id": "run-2026-12-01-0a4b8377",
+      "started_at": "2026-12-01T03:31:15+00:00",
+      "status": "completed"
+    }
+  ],
+  "next_session": "2026-12-01",
+  "notes": [],
+  "previous_sha256": "c302490cfcd498afb7cd9994f2e20a799d8a76e876f2c0db40f1eca1d1dca55e",
+  "provisional_total_gbp": 9907.270986739453,
+  "published_by": {
+    "app_version": "0.30.10",
+    "code_digest": "sha256:571cccd4bb3797e397935828f0fe7b14886c1de3c8972c81f19209732d661610",
+    "options": {
+      "board_time": "12:00",
+      "broker": "t212_demo",
+      "cascade_interval_days": 7,
+      "cascade_time": "09:30",
+      "cascade_weekday": 5,
+      "enable_board": true,
+      "enable_cascade": true,
+      "enable_layer0": true,
+      "enable_public_record": true,
+      "execute_time": "15:30",
+      "layer0_time": "03:30",
+      "log_level": "info",
+      "public_record_backfill_before": "",
+      "public_record_repo": "thebiggfamily-svg/ai-investment-record",
+      "publish_interval_minutes": 30,
+      "resolve_time": "07:00",
+      "snapshot_dir": "/share/house-backups",
+      "snapshot_keep": 30,
+      "snapshot_time": "08:00",
+      "timezone": "Europe/London"
+    }
+  },
+  "reconciliations": [
+    {
+      "as_of": "2026-11-30",
+      "broker": "t212_demo",
+      "broker_lines": {
+        "BDX": {
+          "price_gbp": 166.4295606194133,
+          "units": 1.5886
+        },
+        "BR": {
+          "price_gbp": 141.56976744186048,
+          "units": 1.8232
+        },
+        "CRL": {
+          "price_gbp": 263.9964297668192,
+          "units": 0.8963
+        },
+        "CSH2.L": {
+          "price_gbp": 5.051783097215438,
+          "units": 122.82
+        },
+        "EXR": {
+          "price_gbp": 122.41634738186463,
+          "units": 1.9575
+        },
+        "GLTL.L": {
+          "price_gbp": 33.68997144587696,
+          "units": 23.114
+        },
+        "HAS": {
+          "price_gbp": 84.24674674674675,
+          "units": 2.3976
+        },
+        "IDXX": {
+          "price_gbp": 544.3137254901961,
+          "units": 0.4335
+        },
+        "INXG.L": {
+          "price_gbp": 10.4969415849507,
+          "units": 73.731
+        },
+        "SGLN.L": {
+          "price_gbp": 54.19986302933456,
+          "units": 17.522
+        },
+        "VLTO": {
+          "price_gbp": 91.52957269880126,
+          "units": 2.7779
+        },
+        "VUAG.L": {
+          "price_gbp": 108.78092623532527,
+          "units": 44.9497
+        }
+      },
+      "broker_total_gbp": 9974.51,
+      "discrepancies": [],
+      "fills_matched": 0,
+      "ledger_total_gbp": 9974.510000000002,
+      "notes": null,
+      "open_orders": 0,
+      "reconciled_at": "2026-11-30T15:30:45.006588+00:00",
+      "statement_at": "2026-11-30T15:30:45.511628+00:00",
+      "status": "clean"
+    },
+    {
+      "as_of": "2026-11-30",
+      "broker": "t212_demo",
+      "broker_lines": {
+        "BDX": {
+          "price_gbp": 166.06445927231525,
+          "units": 1.5886
+        },
+        "BR": {
+          "price_gbp": 141.14194822290477,
+          "units": 1.8232
+        },
+        "CRL": {
+          "price_gbp": 266.5736918442486,
+          "units": 0.8963
+        },
+        "CSH2.L": {
+          "price_gbp": 5.050968897573686,
+          "units": 122.82
+        },
+        "EXR": {
+          "price_gbp": 123.38697318007662,
+          "units": 1.9575
+        },
+        "GLTL.L": {
+          "price_gbp": 33.65016872890888,
+          "units": 23.114
+        },
+        "HAS": {
+          "price_gbp": 85.84000667334,
+          "units": 2.3976
+        },
+        "IDXX": {
+          "price_gbp": 543.2756632064591,
+          "units": 0.4335
+        },
+        "INXG.L": {
+          "price_gbp": 10.501959826938467,
+          "units": 73.731
+        },
+        "SGLN.L": {
+          "price_gbp": 54.049766008446525,
+          "units": 17.522
+        },
+        "VLTO": {
+          "price_gbp": 91.22358616220886,
+          "units": 2.7779
+        },
+        "VUAG.L": {
+          "price_gbp": 109.07992711853471,
+          "units": 44.9497
+        }
+      },
+      "broker_total_gbp": 9990.06,
+      "discrepancies": [],
+      "fills_matched": 0,
+      "ledger_total_gbp": 9990.04,
+      "notes": null,
+      "open_orders": 0,
+      "reconciled_at": "2026-12-01T03:30:54.383476+00:00",
+      "statement_at": "2026-12-01T03:30:54.633588+00:00",
+      "status": "clean"
+    },
+    {
+      "as_of": "2026-11-30",
+      "broker": "t212_demo",
+      "broker_lines": {
+        "BDX": {
+          "price_gbp": 166.01410046581898,
+          "units": 1.5886
+        },
+        "BR": {
+          "price_gbp": 141.1035541904344,
+          "units": 1.8232
+        },
+        "CRL": {
+          "price_gbp": 265.55840678344305,
+          "units": 0.8963
+        },
+        "CSH2.L": {
+          "price_gbp": 5.050968897573686,
+          "units": 122.82
+        },
+        "EXR": {
+          "price_gbp": 123.35121328224777,
+          "units": 1.9575
+        },
+        "GLTL.L": {
+          "price_gbp": 33.65016872890888,
+          "units": 23.114
+        },
+        "HAS": {
+          "price_gbp": 85.81498164831497,
+          "units": 2.3976
+        },
+        "IDXX": {
+          "price_gbp": 543.1141868512111,
+          "units": 0.4335
+        },
+        "INXG.L": {
+          "price_gbp": 10.501959826938467,
+          "units": 73.731
+        },
+        "SGLN.L": {
+          "price_gbp": 54.049766008446525,
+          "units": 17.522
+        },
+        "VLTO": {
+          "price_gbp": 91.19838727096008,
+          "units": 2.7779
+        },
+        "VUAG.L": {
+          "price_gbp": 109.07992711853471,
+          "units": 44.9497
+        }
+      },
+      "broker_total_gbp": 9988.71,
+      "discrepancies": [],
+      "fills_matched": 0,
+      "ledger_total_gbp": 9988.710000000001,
+      "notes": null,
+      "open_orders": 0,
+      "reconciled_at": "2026-12-01T03:58:43.914453+00:00",
+      "statement_at": "2026-12-01T03:58:44.156090+00:00",
+      "status": "clean"
+    }
+  ],
+  "rendered_at": "2026-12-02T03:31:19Z",
+  "schema_version": "1",
+  "seq": 49,
+  "session": "2026-11-30",
+  "source_key": "2026-11-30",
+  "valuation": {
+    "cash_gbp": 891.4338424890136,
+    "cashflow_gbp": null,
+    "cashflow_note": null,
+    "costs_to_date": 11.270161963359758,
+    "equity_gbp": 6591.727027353489,
+    "finalised_at": "2026-12-02T03:30:43.347864+00:00",
+    "mark_state": "final",
+    "positions": [
+      {
+        "asset": "CASH",
+        "asset_class": "cash",
+        "avg_cost_gbp": 1.0,
+        "price_gbp": 1.0,
+        "units": 271.07,
+        "value_gbp": 271.07
+      },
+      {
+        "asset": "BR",
+        "asset_class": "stock",
+        "avg_cost_gbp": 142.27731461167178,
+        "price_gbp": 141.030076,
+        "units": 1.8232,
+        "value_gbp": 257.13
+      },
+      {
+        "asset": "CRL",
+        "asset_class": "stock",
+        "avg_cost_gbp": 258.2617427200714,
+        "price_gbp": 264.681474,
+        "units": 0.8963,
+        "value_gbp": 237.23
+      },
+      {
+        "asset": "CSH2.L",
+        "asset_class": "cash",
+        "avg_cost_gbp": 5.0427454811919885,
+        "price_gbp": 5.051,
+        "units": 122.82,
+        "value_gbp": 620.36
+      },
+      {
+        "asset": "EXR",
+        "asset_class": "stock",
+        "avg_cost_gbp": 118.55938697318008,
+        "price_gbp": 121.979182,
+        "units": 1.9575,
+        "value_gbp": 238.77
+      },
+      {
+        "asset": "IDXX",
+        "asset_class": "stock",
+        "avg_cost_gbp": 514.8558246828143,
+        "price_gbp": 541.549383,
+        "units": 0.4335,
+        "value_gbp": 234.76
+      },
+      {
+        "asset": "SGLN.L",
+        "asset_class": "gold",
+        "avg_cost_gbp": 54.34824791690446,
+        "price_gbp": 54.05,
+        "units": 17.522,
+        "value_gbp": 947.06
+      },
+      {
+        "asset": "HAS",
+        "asset_class": "stock",
+        "avg_cost_gbp": 89.46446446446446,
+        "price_gbp": 85.564863,
+        "units": 2.3976,
+        "value_gbp": 205.15
+      },
+      {
+        "asset": "VUAG.L",
+        "asset_class": "index",
+        "avg_cost_gbp": 108.02697237133951,
+        "price_gbp": 109.080002,
+        "units": 44.9497,
+        "value_gbp": 4903.11
+      },
+      {
+        "asset": "WHT_DRAG",
+        "asset_class": "adjustment",
+        "avg_cost_gbp": 1.0,
+        "price_gbp": 1.0,
+        "units": -0.25281396,
+        "value_gbp": -0.25
+      },
+      {
+        "asset": "VLTO",
+        "asset_class": "stock",
+        "avg_cost_gbp": 90.87080168472588,
+        "price_gbp": 90.93271,
+        "units": 2.7779,
+        "value_gbp": 252.6
+      },
+      {
+        "asset": "INXG.L",
+        "asset_class": "gilts",
+        "avg_cost_gbp": 10.510368772972022,
+        "price_gbp": 10.502,
+        "units": 73.731,
+        "value_gbp": 774.32
+      },
+      {
+        "asset": "GLTL.L",
+        "asset_class": "gilts",
+        "avg_cost_gbp": 33.40789132127715,
+        "price_gbp": 33.650002,
+        "units": 23.114,
+        "value_gbp": 777.79
+      },
+      {
+        "asset": "BDX",
+        "asset_class": "stock",
+        "avg_cost_gbp": 165.86931889714214,
+        "price_gbp": 165.532808,
+        "units": 1.5886,
+        "value_gbp": 262.97
+      }
+    ],
+    "risk_off_gbp": 2499.173189128912,
+    "total_gbp": 9982.081245009107,
+    "valuation_date": "2026-11-30"
+  }
+}
