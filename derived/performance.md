@@ -1,14 +1,14 @@
 # Performance
 
-_Built from the published files (`seq` 4–52, with the correction in `seq` 11) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 4–55, with the correction in `seq` 11) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
-From the practice account's opening valuation on 2026-11-09 to 2026-12-01, 16 valuations.
+From the practice account's opening valuation on 2026-11-09 to 2026-12-02, 17 valuations.
 
 | the house | benchmark | 60/40 | cash | max drawdown | costs paid |
 |---|---|---|---|---|---|
-| 0.06% | 0.57% | 0.29% | 0.24% | -5.00% | £11.49 |
+| 0.62% | 0.74% | 0.43% | 0.25% | -5.00% | £11.50 |
 
-Latest mark £10,005.94 (final, at closing prices); the broker's own valuation at the next night's check, £10,011.03, at its live prices, after-hours moves included.
+Latest mark £10,061.97 (final, at closing prices); the broker's own valuation at the next night's check, £10,068.36, at its live prices, after-hours moves included.
 
 Returns are time-weighted: the index steps over every cash flow, so money moved in or out is never counted as a gain or a loss. The benchmark is the S&P 500 in sterling, total return, less 0.07% a year; the 60/40 is that and short gilts, rebalanced quarterly. A few weeks of returns say almost nothing about skill; the scoreboard is where that is measured.
 
@@ -18,6 +18,7 @@ Each return is measured from the opening valuation on 2026-11-09; "vs" is the ho
 
 | session | mark | the house | benchmark | 60/40 | vs benchmark | vs 60/40 |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | £10,061.97 | +0.62% | +0.74% | +0.43% | -0.12pp | +0.19pp |
 | 2026-12-01 | £10,005.94 | +0.06% | +0.57% | +0.29% | -0.51pp | -0.23pp |
 | 2026-11-30 | £9,982.08 | -0.18% | -0.67% | -0.40% | +0.49pp | +0.22pp |
 | 2026-11-27 | £9,908.55 | -0.91% | -1.39% | -0.83% | +0.48pp | -0.08pp |
@@ -42,7 +43,7 @@ Each month from the last valuation before its first day to its last, so no day f
 | month | the house | benchmark | 60/40 | vs benchmark | vs 60/40 | worst drawdown | mark at month end | equity at month end |
 |---|---|---|---|---|---|---|---|---|
 | 2026-11 (from 09) | -0.18% | -0.67% | -0.40% | +0.49pp | +0.22pp | -5.00% | £9,982.08 | 66.04% |
-| 2026-12 (to 01) | +0.24% | +1.25% | +0.69% | -1.01pp | -0.45pp | 0.00% | £10,005.94 | 80.69% |
+| 2026-12 (to 02) | +0.80% | +1.42% | +0.83% | -0.62pp | -0.03pp | 0.00% | £10,061.97 | 81.37% |
 
 <details>
 <summary>Equity weight, session by session</summary>
@@ -65,6 +66,7 @@ Each month from the last valuation before its first day to its last, so no day f
 | 2026-11-27 | 65.89% | 25.12% | 9.00% |
 | 2026-11-30 | 66.04% | 25.04% | 8.93% |
 | 2026-12-01 | 80.69% | 14.78% | 4.53% |
+| 2026-12-02 | 81.37% | 14.82% | 3.81% |
 
 </details>
 
