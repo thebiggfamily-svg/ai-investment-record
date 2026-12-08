@@ -1,0 +1,59 @@
+{
+  "backfill": false,
+  "decision": {
+    "action": "reject",
+    "decided_at": "2026-12-08T14:10:39+00:00",
+    "decided_by": "human",
+    "from_status": "pending",
+    "id": 3,
+    "note": "Rejected - needs an update to the wider think_coverage definition",
+    "proposal_id": 3,
+    "to_status": "rejected"
+  },
+  "kind": "board",
+  "made_at": "2026-12-08T14:10:39Z",
+  "previous_sha256": "f43cbe9fe8de0e60baf0ea6a69f7fa69b560513a55df26452ba1dcc2061c4aed",
+  "proposal": {
+    "after_text": "{{thin_coverage}}\n\nWhen your evidence for a name is thin — a search you could not complete, a catalyst you\ncould not confirm — that must show up in the call itself, not only in the evidence field.\nWiden the interval, or move the median toward zero, or say the tape alone cannot support a\ndirectional view. A positive or negative call filed at unchanged conviction beside a note\nthat the confirming search was not completed is a view the evidence does not carry, and\nthe house reads it as if it did.",
+    "base_version": "1.6.0",
+    "before_text": "{{thin_coverage}}",
+    "created_at": "2026-12-05T12:04:03+00:00",
+    "eligible_after": null,
+    "evidence": "2026-11-24: sector_assessor filed four 'thin' evidence reviews (ACN, BBY, FISV, HUM) because web search was unavailable, and filed directional calls on all four. 2026-11-26: filed two 'thin' reviews (MRNA, FISV) and filed POSITIVE calls on both, including FISV at +33.1% relative in a month attributed to an overhang that had 'faded' with 'no fresh search this run to confirm the catalyst'. Documented by the CRO in both runs. sector_assessor has 0 of 205 calls resolved, so this is not a performance judgement.",
+    "id": 3,
+    "rationale": "Structural, not performance: the agent declares its gaps honestly — which is the hard part and it is doing it — but its prompt does not tell it what a declared gap should do to the call. The {{thin_coverage}} block evidently gets the declaration right and the consequence wrong. This matters more for sector_assessor than for the others because it carries 0.774 rank correlation with technicals_assessor over 7 runs, so a thin-evidence positive from it is likely to look like confirmation of a tape read rather than an independent check on one.",
+    "review_id": "run-2026-12-05-ae5dfd4a",
+    "target": "sector_assessor",
+    "type": "prompt_amendment"
+  },
+  "published_by": {
+    "app_version": "0.30.12",
+    "code_digest": "sha256:a786bec982018a6a948d331e7eb4d8d7a052ed09b7ac106fe45a80c93f521a59",
+    "options": {
+      "board_time": "12:00",
+      "broker": "t212_demo",
+      "cascade_interval_days": 7,
+      "cascade_time": "09:30",
+      "cascade_weekday": 5,
+      "enable_board": true,
+      "enable_cascade": true,
+      "enable_layer0": true,
+      "enable_public_record": true,
+      "execute_time": "15:30",
+      "layer0_time": "03:30",
+      "log_level": "info",
+      "public_record_backfill_before": "",
+      "public_record_repo": "thebiggfamily-svg/ai-investment-record",
+      "publish_interval_minutes": 30,
+      "resolve_time": "07:00",
+      "snapshot_dir": "/share/house-backups",
+      "snapshot_keep": 30,
+      "snapshot_time": "08:00",
+      "timezone": "Europe/London"
+    }
+  },
+  "rendered_at": "2026-12-08T14:51:42Z",
+  "schema_version": "1",
+  "seq": 66,
+  "source_key": "decision 3"
+}

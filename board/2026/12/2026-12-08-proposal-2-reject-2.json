@@ -1,0 +1,59 @@
+{
+  "backfill": false,
+  "decision": {
+    "action": "reject",
+    "decided_at": "2026-12-08T14:10:22+00:00",
+    "decided_by": "human",
+    "from_status": "pending",
+    "id": 2,
+    "note": "Rejected - the problem is upstream at the macro assessment layer.",
+    "proposal_id": 2,
+    "to_status": "rejected"
+  },
+  "kind": "board",
+  "made_at": "2026-12-08T14:10:22Z",
+  "previous_sha256": "69862f5ae91f6c432d26907e2079e12efe3de4c476f83e1fbf7705b8b72e63a7",
+  "proposal": {
+    "after_text": "Moving off it is allowed within the band and requires `deviation_reason` — one sentence\nnaming what you see that the macro desks do not. How many desks agree is not what you see\nthat they do not: it is their view. Several agents reading the same print — one FOMC\ndecision, one yield level, one uncertainty spike — is one observation, and citing it as\nmultiple independent agents is the error the house has most often made when moving this\nnumber. Name the observation, not the number of agents who cited it, and say how many\ndistinct observations you actually have.\n\nThat count is a reason to move, not only a thing to report. In November 2026 you named the\nshared-episode double-count in all seven runs and took the anchor unadjusted in all seven.\nIf you judge that several desks have priced one observation more than once, that is\nprecisely something you see that the desks do not, and it is a deviation_reason — say which\nway it biases the anchor and move within the band accordingly, or say explicitly why you\nare taking an anchor you have just described as overstating the evidence. Naming the\nproblem and then taking the number unchanged is not a resolution of it.",
+    "base_version": "1.12.0",
+    "before_text": "Moving off it is allowed within the band and requires `deviation_reason` — one sentence\nnaming what you see that the macro desks do not. How many desks agree is not what you see\nthat they do not: it is their view. Several agents reading the same print — one FOMC\ndecision, one yield level, one uncertainty spike — is one observation, and citing it as\nmultiple independent agents is the error the house has most often made when moving this\nnumber. Name the observation, not the number of agents who cited it, and say how many\ndistinct observations you actually have.",
+    "created_at": "2026-12-05T12:04:03+00:00",
+    "eligible_after": null,
+    "evidence": "sleeve_decision 0.0 in all six priced sub-periods; macro_ladder -1.1296pp over the period and -1.3969pp in the 11-20 to 11-23 window alone. risk_off_allocation's own commentary names the duplication in every run ('one coherent observation rather than several', 11-26; 'all one coherent episode', 11-21; 'describing the same stress episode retracing from different angles', 11-24). The CRO filed it as a monthly-review item in all seven of its reviews. macro_stance shows the anchor at 0.844 → 0.744 → 0.676 → 0.564 → 0.684 → 0.656 across sixteen days.",
+    "id": 2,
+    "rationale": "Structural: the agent's own prompt already warns about this exact error and the agent diagnoses it correctly every run, yet the prompt never tells it that the diagnosis is itself grounds to move. The amendment closes that gap without changing the default — taking the anchor remains permitted and needs no justification; what changes is that an agent which has publicly concluded the anchor overstates the evidence must either act on that or say why not. It does not instruct a direction.",
+    "review_id": "run-2026-12-05-ae5dfd4a",
+    "target": "risk_off_allocation",
+    "type": "prompt_amendment"
+  },
+  "published_by": {
+    "app_version": "0.30.12",
+    "code_digest": "sha256:a786bec982018a6a948d331e7eb4d8d7a052ed09b7ac106fe45a80c93f521a59",
+    "options": {
+      "board_time": "12:00",
+      "broker": "t212_demo",
+      "cascade_interval_days": 7,
+      "cascade_time": "09:30",
+      "cascade_weekday": 5,
+      "enable_board": true,
+      "enable_cascade": true,
+      "enable_layer0": true,
+      "enable_public_record": true,
+      "execute_time": "15:30",
+      "layer0_time": "03:30",
+      "log_level": "info",
+      "public_record_backfill_before": "",
+      "public_record_repo": "thebiggfamily-svg/ai-investment-record",
+      "publish_interval_minutes": 30,
+      "resolve_time": "07:00",
+      "snapshot_dir": "/share/house-backups",
+      "snapshot_keep": 30,
+      "snapshot_time": "08:00",
+      "timezone": "Europe/London"
+    }
+  },
+  "rendered_at": "2026-12-08T14:51:38Z",
+  "schema_version": "1",
+  "seq": 65,
+  "source_key": "decision 2"
+}

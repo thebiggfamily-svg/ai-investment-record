@@ -2,7 +2,7 @@
 
 _Built from the proof files under `ots/` and rebuilt whenever one changes. Not evidence itself: the proofs are._
 
-63 published events; 63 with every file anchored in a Bitcoin block, 0 still pending. A pending proof is upgraded once its calendar has put it in a block, usually within hours; `ots verify -f <file> ots/<file>.ots` checks one against Bitcoin.
+66 published events; 63 with every file anchored in a Bitcoin block, 3 still pending. A pending proof is upgraded once its calendar has put it in a block, usually within hours; `ots verify -f <file> ots/<file>.ots` checks one against Bitcoin.
 
 | event | files | proofs |
 |---|---|---|
@@ -68,4 +68,7 @@ _Built from the proof files under `ots/` and rebuilt whenever one changes. Not e
 | [daily/2026/11/2026-11-10](../daily/2026/11/2026-11-10.md) | 2 | anchored, block 975,519 |
 | [daily/2026/11/2026-11-09](../daily/2026/11/2026-11-09.md) | 2 | anchored, block 975,385 |
 | [corrections/2026/11/2026-11-17-daily-2026-11-09-392476d7](../corrections/2026/11/2026-11-17-daily-2026-11-09-392476d7.md) | 2 | anchored, block 976,299 |
+| [board/2026/12/2026-12-08-proposal-3-reject-3](../board/2026/12/2026-12-08-proposal-3-reject-3.md) | 2 | pending (alice, bob, finney) |
+| [board/2026/12/2026-12-08-proposal-2-reject-2](../board/2026/12/2026-12-08-proposal-2-reject-2.md) | 2 | pending (alice, bob, finney) |
+| [board/2026/12/2026-12-08-proposal-1-approve-1](../board/2026/12/2026-12-08-proposal-1-approve-1.md) | 2 | pending (alice, bob, finney) |
 | [board/2026/12/2026-12-05-review](../board/2026/12/2026-12-05-review.md) | 2 | anchored, block 978,882 |
