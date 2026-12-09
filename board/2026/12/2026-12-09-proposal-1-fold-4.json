@@ -1,0 +1,59 @@
+{
+  "backfill": false,
+  "decision": {
+    "action": "fold",
+    "decided_at": "2026-12-09T03:31:06+00:00",
+    "decided_by": "house",
+    "from_status": "committed",
+    "id": 4,
+    "note": "now in the agent file at 1.23.0+a1",
+    "proposal_id": 1,
+    "to_status": "folded"
+  },
+  "kind": "board",
+  "made_at": "2026-12-09T03:31:06Z",
+  "previous_sha256": "f9084c0d38bd9ee70ff554af0effda68c9568418a0d7f5df6538951bcee2bf51",
+  "proposal": {
+    "after_text": "`cro_caps` gives each cap as the most its names may carry of the portfolio. A stock-book\ncap is a share of the stock sleeve, not of the names you buy, so the limit does not move\nwhen you close a name.\n\nBefore you write your commentary, add up your own weights against each cap and say for\neach one you are near whether you are inside it or over it. Do not write that a cluster\n\"sits inside\" a cap unless you have done that sum. In November 2026 the house recorded\nseven breaches across four runs, every one with cro_override false and every one\naccompanied by commentary asserting the book was within the caps; the arithmetic is\ncounted in Python either way, so the only thing a wrong assertion changes is whether the\nrecord shows a judgement or a miscount. If you are over, that is permitted: set\ncro_override true and name the cap. If you believe you are inside, say which cap and by\nhow much.",
+    "base_version": "1.23.0",
+    "before_text": "`cro_caps` gives each cap as the most its names may carry of the portfolio. A stock-book\ncap is a share of the stock sleeve, not of the names you buy, so the limit does not move\nwhen you close a name.",
+    "created_at": "2026-12-05T12:04:03+00:00",
+    "eligible_after": null,
+    "evidence": "cro_caps_counted across 7 runs: 2026-11-20 Industrials 33.1% vs 30%; 2026-11-21 defensive-rotation 55.8% vs 50% and Health Care 41.0% vs 35%; 2026-11-24 defensive-rotation 51.2% vs 42% and Health Care 37.6% vs 35%; 2026-11-26 defensive-rotation 51.8% vs 42% and Health Care 37.6% vs 35%. Seven breaches, cio_override false on all seven. CIO prose in the same runs: 'Health Care and Industrials both sit inside the CRO's caps' (11-17), 'both of which it remains comfortably inside' (11-20). The 2026-11-20 absence was itself caused by a cap breach (cro_cap_exceeded, 6 retries recorded across the month).",
+    "id": 1,
+    "rationale": "This is a structural defect, not a performance matter: the CIO's file already tells it that a book over a cap it describes as inside is a miscount on the record, and it miscounted four runs running anyway. The amendment makes the counting step explicit and sits immediately after the passage that defines the caps. It changes nothing about the CIO's authority — it is never refused for going over — only whether the record shows an override or an error.",
+    "review_id": "run-2026-12-05-ae5dfd4a",
+    "target": "cio",
+    "type": "prompt_amendment"
+  },
+  "published_by": {
+    "app_version": "0.30.12",
+    "code_digest": "sha256:a786bec982018a6a948d331e7eb4d8d7a052ed09b7ac106fe45a80c93f521a59",
+    "options": {
+      "board_time": "12:00",
+      "broker": "t212_demo",
+      "cascade_interval_days": 7,
+      "cascade_time": "09:30",
+      "cascade_weekday": 5,
+      "enable_board": true,
+      "enable_cascade": true,
+      "enable_layer0": true,
+      "enable_public_record": true,
+      "execute_time": "15:30",
+      "layer0_time": "03:30",
+      "log_level": "info",
+      "public_record_backfill_before": "",
+      "public_record_repo": "thebiggfamily-svg/ai-investment-record",
+      "publish_interval_minutes": 30,
+      "resolve_time": "07:00",
+      "snapshot_dir": "/share/house-backups",
+      "snapshot_keep": 30,
+      "snapshot_time": "08:00",
+      "timezone": "Europe/London"
+    }
+  },
+  "rendered_at": "2026-12-09T03:31:38Z",
+  "schema_version": "1",
+  "seq": 70,
+  "source_key": "decision 4"
+}
