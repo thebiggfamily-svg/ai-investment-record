@@ -1,0 +1,69 @@
+{
+  "assumptions": [
+    {
+      "agent_name": "sentiment_macro",
+      "assumption": "The Fed holds its target range near current levels, i.e. no abrupt policy shock on top of the already-expected gradual easing path",
+      "check_on": "2026-12-08",
+      "checked_at": "2026-12-09T07:00:31+00:00",
+      "id": 10,
+      "note": null,
+      "observed_max": 4.0,
+      "observed_min": 4.0,
+      "observed_num": null,
+      "run_id": "run-2026-11-10-73583523",
+      "status": "held"
+    }
+  ],
+  "backfill": false,
+  "day": "2026-12-09",
+  "kind": "outcomes",
+  "layer0": [
+    {
+      "cascade_run_id": null,
+      "check_date": "2026-12-02",
+      "drawdown_pct": -1.4402309707484684,
+      "index_move_pct": 1.4705704921863294,
+      "index_range_pct": 2.539825884164437,
+      "outcome_resolved_at": "2026-12-09T07:00:24+00:00",
+      "outcome_window": 5,
+      "overall_trigger_fired": 0,
+      "positioning_changed": null,
+      "regime": "trend_down/vol_normal",
+      "session_date": "2026-12-01",
+      "vix_peak": 23.260000228881836
+    }
+  ],
+  "made_at": "2026-12-09T07:00:31Z",
+  "predictions": [],
+  "previous_sha256": "6103e5d47a976f381453400a12f576fb54fcb68abd7fa96ac9df14ee853c5597",
+  "published_by": {
+    "app_version": "0.30.12",
+    "code_digest": "sha256:a786bec982018a6a948d331e7eb4d8d7a052ed09b7ac106fe45a80c93f521a59",
+    "options": {
+      "board_time": "12:00",
+      "broker": "t212_demo",
+      "cascade_interval_days": 7,
+      "cascade_time": "09:30",
+      "cascade_weekday": 5,
+      "enable_board": true,
+      "enable_cascade": true,
+      "enable_layer0": true,
+      "enable_public_record": true,
+      "execute_time": "15:30",
+      "layer0_time": "03:30",
+      "log_level": "info",
+      "public_record_backfill_before": "",
+      "public_record_repo": "thebiggfamily-svg/ai-investment-record",
+      "publish_interval_minutes": 30,
+      "resolve_time": "07:00",
+      "snapshot_dir": "/share/house-backups",
+      "snapshot_keep": 30,
+      "snapshot_time": "08:00",
+      "timezone": "Europe/London"
+    }
+  },
+  "rendered_at": "2026-12-10T00:05:05Z",
+  "schema_version": "1",
+  "seq": 71,
+  "source_key": "2026-12-09"
+}

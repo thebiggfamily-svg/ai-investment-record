@@ -1,6 +1,6 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–68) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–72) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
 
@@ -16,7 +16,7 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 | VUAG.L | sell | £417.81 | filled | £355.36 | £107.98 | £0.00 | 2026-12-07T15:30 |
 | CMOD.L | buy | £484.34 | filled, with 1 top-up(s) | £466.97 | £24.61 | £0.70 | 2026-12-08T15:30 |
 | CRL | buy | £32.13 | filled | £37.58 | £267.09 | £0.06 | 2026-12-07T15:31 |
-| CSH2.L | buy | £546.67 | filled | £495.44 | £5.06 | £0.00 | 2026-12-07T15:32 |
+| CSH2.L | buy | £546.67 | filled, with 1 top-up(s) | £520.82 | £5.06 | £0.01 | 2026-12-08T15:31 |
 
 ### run-2026-12-01-446e1ca7
 

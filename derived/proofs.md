@@ -2,7 +2,7 @@
 
 _Built from the proof files under `ots/` and rebuilt whenever one changes. Not evidence itself: the proofs are._
 
-70 published events; 70 with every file anchored in a Bitcoin block, 0 still pending. A pending proof is upgraded once its calendar has put it in a block, usually within hours; `ots verify -f <file> ots/<file>.ots` checks one against Bitcoin.
+72 published events; 70 with every file anchored in a Bitcoin block, 2 still pending. A pending proof is upgraded once its calendar has put it in a block, usually within hours; `ots verify -f <file> ots/<file>.ots` checks one against Bitcoin.
 
 | event | files | proofs |
 |---|---|---|
@@ -16,6 +16,7 @@ _Built from the proof files under `ots/` and rebuilt whenever one changes. Not e
 | [runs/2026/11/2026-11-17-weekly-e842069e](../runs/2026/11/2026-11-17-weekly-e842069e.md) | 2 | anchored, block 976,258 |
 | [runs/2026/11/2026-11-10-weekly-73583523](../runs/2026/11/2026-11-10-weekly-73583523.md) | 2 | anchored, block 975,319 |
 | [runs/2026/11/2026-11-10-weekly-38603a9d](../runs/2026/11/2026-11-10-weekly-38603a9d.md) | 2 | anchored, block 975,319 |
+| [outcomes/2026/12/2026-12-09](../outcomes/2026/12/2026-12-09.md) | 2 | pending (alice, bob, finney) |
 | [outcomes/2026/12/2026-12-08](../outcomes/2026/12/2026-12-08.md) | 2 | anchored, block 979,355 |
 | [outcomes/2026/12/2026-12-05](../outcomes/2026/12/2026-12-05.md) | 2 | anchored, block 978,947 |
 | [outcomes/2026/12/2026-12-04](../outcomes/2026/12/2026-12-04.md) | 2 | anchored, block 978,825 |
@@ -32,6 +33,7 @@ _Built from the proof files under `ots/` and rebuilt whenever one changes. Not e
 | [outcomes/2026/11/2026-11-19](../outcomes/2026/11/2026-11-19.md) | 2 | anchored, block 976,658 |
 | [outcomes/2026/11/2026-11-18](../outcomes/2026/11/2026-11-18.md) | 2 | anchored, block 976,507 |
 | [outcomes/2026/11/2026-11-17](../outcomes/2026/11/2026-11-17.md) | 2 | anchored, block 976,350 |
+| [executions/2026/12/2026-12-09](../executions/2026/12/2026-12-09.md) | 2 | pending (alice, bob, finney) |
 | [executions/2026/12/2026-12-08](../executions/2026/12/2026-12-08.md) | 2 | anchored, block 979,355 |
 | [executions/2026/12/2026-12-07](../executions/2026/12/2026-12-07.md) | 2 | anchored, block 979,217 |
 | [executions/2026/12/2026-12-05](../executions/2026/12/2026-12-05.md) | 2 | anchored, block 978,947 |
