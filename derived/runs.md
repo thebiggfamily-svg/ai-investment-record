@@ -1,8 +1,23 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–72) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–74) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
+
+### run-2026-12-10-741a58d9
+
+[2026-12-10 · out of cycle trigger · completed](../runs/2026/12/2026-12-10-trigger-741a58d9.md) · equity 73.20%, risk-off 26.80%
+
+| asset | direction | planned | result | filled | price | cost | when |
+|---|---|---|---|---|---|---|---|
+| CRL | sell | £38.15 | awaiting the in-session pass |  |  |  |  |
+| CSH2.L | sell | £347.76 | awaiting the in-session pass |  |  |  |  |
+| VUAG.L | sell | £446.83 | awaiting the in-session pass |  |  |  |  |
+| CMOD.L | sell | £465.50 | awaiting the in-session pass |  |  |  |  |
+| BR | buy | £63.29 | awaiting the in-session pass |  |  |  |  |
+| GLTL.L | buy | £143.81 | awaiting the in-session pass |  |  |  |  |
+| INXG.L | buy | £430.93 | awaiting the in-session pass |  |  |  |  |
+| SGLN.L | buy | £693.31 | awaiting the in-session pass |  |  |  |  |
 
 ### run-2026-12-05-c57c46f9
 
