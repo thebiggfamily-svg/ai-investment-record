@@ -1,6 +1,6 @@
 # Holdings
 
-_Built from the published files (`seq` 1–74, with the correction in `seq` 11) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–76, with the correction in `seq` 11) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 As marked for 2026-12-08 (final).
 

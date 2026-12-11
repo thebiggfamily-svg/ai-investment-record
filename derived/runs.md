@@ -1,6 +1,6 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–74) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–76) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
 
@@ -10,14 +10,14 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 
 | asset | direction | planned | result | filled | price | cost | when |
 |---|---|---|---|---|---|---|---|
-| CRL | sell | £38.15 | awaiting the in-session pass |  |  |  |  |
-| CSH2.L | sell | £347.76 | awaiting the in-session pass |  |  |  |  |
-| VUAG.L | sell | £446.83 | awaiting the in-session pass |  |  |  |  |
-| CMOD.L | sell | £465.50 | awaiting the in-session pass |  |  |  |  |
-| BR | buy | £63.29 | awaiting the in-session pass |  |  |  |  |
-| GLTL.L | buy | £143.81 | awaiting the in-session pass |  |  |  |  |
-| INXG.L | buy | £430.93 | awaiting the in-session pass |  |  |  |  |
-| SGLN.L | buy | £693.31 | awaiting the in-session pass |  |  |  |  |
+| CRL | sell | £38.15 | filled | £32.50 | £255.10 | £0.05 | 2026-12-10T15:30 |
+| CSH2.L | sell | £347.76 | filled | £350.23 | £5.06 | £0.00 | 2026-12-10T15:30 |
+| VUAG.L | sell | £446.83 | filled | £451.76 | £106.92 | £0.00 | 2026-12-10T15:30 |
+| CMOD.L | sell | £465.50 | filled | £469.09 | £24.74 | £0.70 | 2026-12-10T15:30 |
+| BR | buy | £63.29 | filled | £59.61 | £150.08 | £0.09 | 2026-12-10T15:30 |
+| GLTL.L | buy | £143.81 | filled | £133.98 | £34.17 | £0.00 | 2026-12-10T15:30 |
+| INXG.L | buy | £430.93 | sent, not yet filled |  |  |  |  |
+| SGLN.L | buy | £693.31 | sent, not yet filled |  |  |  |  |
 
 ### run-2026-12-05-c57c46f9
 
