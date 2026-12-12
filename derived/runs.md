@@ -1,6 +1,6 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–78) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–80) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
 
@@ -10,14 +10,14 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 
 | asset | direction | planned | result | filled | price | cost | when |
 |---|---|---|---|---|---|---|---|
-| BDX | sell | £42.88 | awaiting the in-session pass |  |  |  |  |
-| IDXX | sell | £36.07 | awaiting the in-session pass |  |  |  |  |
-| VUAG.L | sell | £980.12 | awaiting the in-session pass |  |  |  |  |
-| CSH2.L | buy | £223.16 | awaiting the in-session pass |  |  |  |  |
-| GLTL.L | buy | £93.28 | awaiting the in-session pass |  |  |  |  |
-| HAS | buy | £22.59 | awaiting the in-session pass |  |  |  |  |
-| INXG.L | buy | £278.51 | awaiting the in-session pass |  |  |  |  |
-| SGLN.L | buy | £597.08 | awaiting the in-session pass |  |  |  |  |
+| BDX | sell | £42.88 | filled | £55.68 | £163.09 | £0.08 | 2026-12-11T15:30 |
+| IDXX | sell | £36.07 | filled | £43.48 | £552.48 | £0.07 | 2026-12-11T15:30 |
+| VUAG.L | sell | £980.12 | filled | £914.58 | £105.98 | £0.00 | 2026-12-11T15:30 |
+| CSH2.L | buy | £223.16 | filled | £186.21 | £5.06 | £0.00 | 2026-12-11T15:30 |
+| GLTL.L | buy | £93.28 | sent, not yet filled |  |  |  |  |
+| HAS | buy | £22.59 | sent, not yet filled |  |  |  |  |
+| INXG.L | buy | £278.51 | filled | £233.11 | £10.72 | £0.00 | 2026-12-11T15:30 |
+| SGLN.L | buy | £597.08 | sent, not yet filled |  |  |  |  |
 
 ### run-2026-12-10-741a58d9
 
@@ -31,8 +31,8 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 | CMOD.L | sell | £465.50 | filled | £469.09 | £24.74 | £0.70 | 2026-12-10T15:30 |
 | BR | buy | £63.29 | filled | £59.61 | £150.08 | £0.09 | 2026-12-10T15:30 |
 | GLTL.L | buy | £143.81 | filled | £133.98 | £34.17 | £0.00 | 2026-12-10T15:30 |
-| INXG.L | buy | £430.93 | sent, not yet filled |  |  |  |  |
-| SGLN.L | buy | £693.31 | sent, not yet filled |  |  |  |  |
+| INXG.L | buy | £430.93 | filled | £401.94 | £10.71 | £0.00 | 2026-12-10T15:30 |
+| SGLN.L | buy | £693.31 | filled | £646.59 | £56.04 | £0.00 | 2026-12-10T15:30 |
 
 ### run-2026-12-05-c57c46f9
 
