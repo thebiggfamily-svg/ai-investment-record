@@ -1,6 +1,6 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–84) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–87) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
 
@@ -13,10 +13,10 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 | BDX | sell | £42.88 | filled | £55.68 | £163.09 | £0.08 | 2026-12-11T15:30 |
 | IDXX | sell | £36.07 | filled | £43.48 | £552.48 | £0.07 | 2026-12-11T15:30 |
 | VUAG.L | sell | £980.12 | filled | £914.58 | £105.98 | £0.00 | 2026-12-11T15:30 |
-| CSH2.L | buy | £223.16 | filled | £186.21 | £5.06 | £0.00 | 2026-12-11T15:30 |
-| GLTL.L | buy | £93.28 | filled | £76.40 | £34.40 | £0.00 | 2026-12-11T15:30 |
+| CSH2.L | buy | £223.16 | filled, with 1 top-up(s) | £196.23 | £5.06 | £0.00 | 2026-12-14T15:30 |
+| GLTL.L | buy | £93.28 | filled, with 1 top-up(s) | £86.41 | £34.40 | £0.00 | 2026-12-14T15:30 |
 | HAS | buy | £22.59 | filled | £13.38 | £92.21 | £0.02 | 2026-12-11T15:30 |
-| INXG.L | buy | £278.51 | filled | £233.11 | £10.72 | £0.00 | 2026-12-11T15:30 |
+| INXG.L | buy | £278.51 | filled, with 1 top-up(s) | £243.11 | £10.73 | £0.00 | 2026-12-14T15:30 |
 | SGLN.L | buy | £597.08 | filled, with 1 top-up(s) | £535.11 | £55.43 | £0.00 | 2026-12-14T15:30 |
 
 ### run-2026-12-10-741a58d9
