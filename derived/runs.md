@@ -1,8 +1,16 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–87) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–89) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
+
+### run-2026-12-16-f1e5a455
+
+[2026-12-16 · out of cycle trigger · failed](../runs/2026/12/2026-12-16-trigger-f1e5a455.md)
+
+_ [swept: left running by an interrupted process]_
+
+_No trades._
 
 ### run-2026-12-11-525d4f34
 
