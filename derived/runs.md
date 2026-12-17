@@ -1,6 +1,6 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–90) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–92) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
 
@@ -10,16 +10,16 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 
 | asset | direction | planned | result | filled | price | cost | when |
 |---|---|---|---|---|---|---|---|
-| BR | sell | £65.00 | awaiting the in-session pass |  |  |  |  |
-| EXR | sell | £27.37 | awaiting the in-session pass |  |  |  |  |
-| IDXX | sell | £24.51 | awaiting the in-session pass |  |  |  |  |
-| INXG.L | sell | £154.40 | awaiting the in-session pass |  |  |  |  |
-| VLTO | sell | £65.67 | awaiting the in-session pass |  |  |  |  |
-| VUAG.L | sell | £352.26 | awaiting the in-session pass |  |  |  |  |
-| CRL | sell | £227.41 | awaiting the in-session pass |  |  |  |  |
-| CSH2.L | buy | £155.39 | awaiting the in-session pass |  |  |  |  |
-| GLTL.L | buy | £383.20 | awaiting the in-session pass |  |  |  |  |
-| SGLN.L | buy | £409.25 | awaiting the in-session pass |  |  |  |  |
+| BR | sell | £65.00 | filled | £62.37 | £146.93 | £0.09 | 2026-12-16T15:31 |
+| EXR | sell | £27.37 | filled | £29.69 | £119.96 | £0.04 | 2026-12-16T15:30 |
+| IDXX | sell | £24.51 | filled | £25.41 | £539.49 | £0.04 | 2026-12-16T15:31 |
+| INXG.L | sell | £154.40 | filled | £150.52 | £10.68 | £0.00 | 2026-12-16T15:31 |
+| VLTO | sell | £65.67 | filled | £68.04 | £89.23 | £0.10 | 2026-12-16T15:30 |
+| VUAG.L | sell | £352.26 | filled | £351.17 | £105.02 | £0.00 | 2026-12-16T15:30 |
+| CRL | sell | £227.41 | filled | £233.65 | £256.87 | £0.35 | 2026-12-16T15:30 |
+| CSH2.L | buy | £155.39 | sent, not yet filled |  |  |  |  |
+| GLTL.L | buy | £383.20 | sent, not yet filled |  |  |  |  |
+| SGLN.L | buy | £409.25 | filled | £380.84 | £55.21 | £0.00 | 2026-12-16T15:31 |
 
 ### run-2026-12-16-f1e5a455
 
