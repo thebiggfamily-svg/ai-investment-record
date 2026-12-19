@@ -2,7 +2,7 @@
 
 _Built from the proof files under `ots/` and rebuilt whenever one changes. Not evidence itself: the proofs are._
 
-100 published events; 99 with every file anchored in a Bitcoin block, 1 still pending. A pending proof is upgraded once its calendar has put it in a block, usually within hours; `ots verify -f <file> ots/<file>.ots` checks one against Bitcoin.
+100 published events; 100 with every file anchored in a Bitcoin block, 0 still pending. A pending proof is upgraded once its calendar has put it in a block, usually within hours; `ots verify -f <file> ots/<file>.ots` checks one against Bitcoin.
 
 | event | files | proofs |
 |---|---|---|
@@ -72,7 +72,7 @@ _Built from the proof files under `ots/` and rebuilt whenever one changes. Not e
 | [executions/2026/11/2026-11-17](../executions/2026/11/2026-11-17.md) | 2 | anchored, block 976,350 |
 | [executions/2026/11/2026-11-11](../executions/2026/11/2026-11-11.md) | 2 | anchored, block 975,496 |
 | [executions/2026/11/2026-11-10](../executions/2026/11/2026-11-10.md) | 2 | anchored, block 975,362 |
-| [daily/2026/12/2026-12-17](../daily/2026/12/2026-12-17.md) | 2 | pending (alice, bob, finney) |
+| [daily/2026/12/2026-12-17](../daily/2026/12/2026-12-17.md) | 2 | anchored, block 980,744 |
 | [daily/2026/12/2026-12-16](../daily/2026/12/2026-12-16.md) | 2 | anchored, block 980,627 |
 | [daily/2026/12/2026-12-15](../daily/2026/12/2026-12-15.md) | 2 | anchored, block 980,511 |
 | [daily/2026/12/2026-12-14](../daily/2026/12/2026-12-14.md) | 2 | anchored, block 980,362 |
