@@ -1,6 +1,6 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–97) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–99) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
 
@@ -10,17 +10,17 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 
 | asset | direction | planned | result | filled | price | cost | when |
 |---|---|---|---|---|---|---|---|
-| CSH2.L | sell | £395.58 | awaiting the in-session pass |  |  |  |  |
-| GLTL.L | sell | £464.90 | awaiting the in-session pass |  |  |  |  |
-| INXG.L | sell | £117.67 | awaiting the in-session pass |  |  |  |  |
-| SGLN.L | sell | £973.21 | awaiting the in-session pass |  |  |  |  |
-| BDX | buy | £93.05 | awaiting the in-session pass |  |  |  |  |
-| BR | buy | £106.90 | awaiting the in-session pass |  |  |  |  |
-| HAS | buy | £127.36 | awaiting the in-session pass |  |  |  |  |
-| IDXX | buy | £98.60 | awaiting the in-session pass |  |  |  |  |
-| TKO | buy | £281.06 | awaiting the in-session pass |  |  |  |  |
-| VLTO | buy | £110.55 | awaiting the in-session pass |  |  |  |  |
-| VUAG.L | buy | £1,162.23 | awaiting the in-session pass |  |  |  |  |
+| CSH2.L | sell | £395.58 | filled | £386.26 | £5.06 | £0.00 | 2026-12-18T15:32 |
+| GLTL.L | sell | £464.90 | filled | £457.83 | £34.07 | £0.00 | 2026-12-18T15:30 |
+| INXG.L | sell | £117.67 | filled | £107.20 | £10.74 | £0.00 | 2026-12-18T15:30 |
+| SGLN.L | sell | £973.21 | filled | £954.02 | £55.20 | £0.00 | 2026-12-18T15:30 |
+| BDX | buy | £93.05 | sent, not yet filled |  |  |  |  |
+| BR | buy | £106.90 | sent, not yet filled |  |  |  |  |
+| HAS | buy | £127.36 | filled | £129.97 | £88.97 | £0.19 | 2026-12-18T15:43 |
+| IDXX | buy | £98.60 | sent, not yet filled |  |  |  |  |
+| TKO | buy | £281.06 | sent, not yet filled |  |  |  |  |
+| VLTO | buy | £110.55 | sent, not yet filled |  |  |  |  |
+| VUAG.L | buy | £1,162.23 | sent, not yet filled |  |  |  |  |
 
 ### run-2026-12-16-9ce35f71
 
@@ -35,9 +35,9 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 | VLTO | sell | £65.67 | filled | £68.04 | £89.23 | £0.10 | 2026-12-16T15:30 |
 | VUAG.L | sell | £352.26 | filled | £351.17 | £105.02 | £0.00 | 2026-12-16T15:30 |
 | CRL | sell | £227.41 | filled | £233.65 | £256.87 | £0.35 | 2026-12-16T15:30 |
-| CSH2.L | buy | £155.39 | filled | £143.36 | £5.06 | £0.00 | 2026-12-16T15:40 |
+| CSH2.L | buy | £155.39 | filled, with 1 top-up(s) | £153.59 | £5.06 | £0.00 | 2026-12-17T15:36 |
 | GLTL.L | buy | £383.20 | filled, with 1 top-up(s) | £370.28 | £34.04 | £0.01 | 2026-12-17T15:30 |
-| SGLN.L | buy | £409.25 | filled | £380.84 | £55.21 | £0.00 | 2026-12-16T15:31 |
+| SGLN.L | buy | £409.25 | filled, with 1 top-up(s) | £396.60 | £55.90 | £0.01 | 2026-12-17T15:30 |
 
 ### run-2026-12-16-f1e5a455
 
