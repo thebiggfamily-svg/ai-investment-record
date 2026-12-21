@@ -1,0 +1,54 @@
+{
+  "assumptions": [
+    {
+      "agent_name": "sentiment_macro",
+      "assumption": "The Fed holds its target range near current levels (no abrupt policy shock)",
+      "check_on": "2026-12-19",
+      "checked_at": "2026-12-20T07:00:29+00:00",
+      "id": 64,
+      "note": null,
+      "observed_max": 4.25,
+      "observed_min": 4.0,
+      "observed_num": null,
+      "run_id": "run-2026-11-21-bac5742b",
+      "status": "failed"
+    }
+  ],
+  "backfill": false,
+  "day": "2026-12-20",
+  "kind": "outcomes",
+  "layer0": [],
+  "made_at": "2026-12-20T07:00:29Z",
+  "predictions": [],
+  "previous_sha256": "5f845bd102ac843093c105448e5b74d7ba87f3885e3a9f939914d30e2340b337",
+  "published_by": {
+    "app_version": "0.30.15",
+    "code_digest": "sha256:164ffbdf8da58569f8eb3eecf73a14e6a166a90366003a2898011d71d7e3da27",
+    "options": {
+      "board_time": "12:00",
+      "broker": "t212_demo",
+      "cascade_interval_days": 7,
+      "cascade_time": "09:30",
+      "cascade_weekday": 5,
+      "enable_board": true,
+      "enable_cascade": true,
+      "enable_layer0": true,
+      "enable_public_record": true,
+      "execute_time": "15:30",
+      "layer0_time": "03:30",
+      "log_level": "info",
+      "public_record_backfill_before": "",
+      "public_record_repo": "thebiggfamily-svg/ai-investment-record",
+      "publish_interval_minutes": 30,
+      "resolve_time": "07:00",
+      "snapshot_dir": "/share/house-backups",
+      "snapshot_keep": 30,
+      "snapshot_time": "08:00",
+      "timezone": "Europe/London"
+    }
+  },
+  "rendered_at": "2026-12-21T00:05:46Z",
+  "schema_version": "1",
+  "seq": 103,
+  "source_key": "2026-12-20"
+}
