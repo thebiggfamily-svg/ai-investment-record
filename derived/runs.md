@@ -1,8 +1,24 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–105) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–106) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
+
+### run-2026-12-22-dabba021
+
+[2026-12-22 · out of cycle trigger · completed](../runs/2026/12/2026-12-22-trigger-dabba021.md) · equity 87.20%, risk-off 12.80%
+
+| asset | direction | planned | result | filled | price | cost | when |
+|---|---|---|---|---|---|---|---|
+| INXG.L | sell | £425.29 | awaiting the in-session pass |  |  |  |  |
+| SGLN.L | sell | £977.62 | awaiting the in-session pass |  |  |  |  |
+| HAS | sell | £358.09 | awaiting the in-session pass |  |  |  |  |
+| GLTL.L | sell | £185.44 | awaiting the in-session pass |  |  |  |  |
+| CMOD.L | buy | £364.24 | awaiting the in-session pass |  |  |  |  |
+| HUM | buy | £298.79 | awaiting the in-session pass |  |  |  |  |
+| IDXX | buy | £58.59 | awaiting the in-session pass |  |  |  |  |
+| TKO | buy | £126.46 | awaiting the in-session pass |  |  |  |  |
+| VUAG.L | buy | £1,062.55 | awaiting the in-session pass |  |  |  |  |
 
 ### run-2026-12-18-b4837f15
 
