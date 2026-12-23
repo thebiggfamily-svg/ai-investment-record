@@ -1,8 +1,17 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–108) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–109) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
+
+### run-2026-12-23-15887737
+
+[2026-12-23 · out of cycle trigger · completed](../runs/2026/12/2026-12-23-trigger-15887737.md) · equity 88.00%, risk-off 12.00%
+
+| asset | direction | planned | result | filled | price | cost | when |
+|---|---|---|---|---|---|---|---|
+| VUAG.L | sell | £194.36 | awaiting the in-session pass |  |  |  |  |
+| VST | buy | £299.74 | awaiting the in-session pass |  |  |  |  |
 
 ### run-2026-12-22-dabba021
 
