@@ -1,6 +1,6 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–109) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–111) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
 
@@ -10,8 +10,8 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 
 | asset | direction | planned | result | filled | price | cost | when |
 |---|---|---|---|---|---|---|---|
-| VUAG.L | sell | £194.36 | awaiting the in-session pass |  |  |  |  |
-| VST | buy | £299.74 | awaiting the in-session pass |  |  |  |  |
+| VUAG.L | sell | £194.36 | filled | £187.44 | £111.56 | £0.00 | 2026-12-23T15:30 |
+| VST | buy | £299.74 | filled | £266.52 | £118.43 | £0.40 | 2026-12-23T15:30 |
 
 ### run-2026-12-22-dabba021
 
@@ -24,10 +24,10 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 | HAS | sell | £358.09 | filled | £363.23 | £83.37 | £0.54 | 2026-12-22T15:30 |
 | GLTL.L | sell | £185.44 | filled | £185.82 | £34.07 | £0.00 | 2026-12-22T15:30 |
 | CMOD.L | buy | £364.24 | filled | £354.53 | £25.08 | £0.53 | 2026-12-22T15:32 |
-| HUM | buy | £298.79 | sent, not yet filled |  |  |  |  |
-| IDXX | buy | £58.59 | sent, not yet filled |  |  |  |  |
+| HUM | buy | £298.79 | filled | £291.06 | £338.05 | £0.44 | 2026-12-22T15:32 |
+| IDXX | buy | £58.59 | filled | £56.29 | £565.16 | £0.08 | 2026-12-22T15:32 |
 | TKO | buy | £126.46 | filled | £120.26 | £174.64 | £0.18 | 2026-12-22T15:32 |
-| VUAG.L | buy | £1,062.55 | sent, not yet filled |  |  |  |  |
+| VUAG.L | buy | £1,062.55 | filled | £1,025.69 | £110.92 | £0.00 | 2026-12-22T15:32 |
 
 ### run-2026-12-18-b4837f15
 
