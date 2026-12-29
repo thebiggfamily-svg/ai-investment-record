@@ -1,6 +1,6 @@
 # Scoreboard
 
-_Built from the published files (`seq` 1–121, with the correction in `seq` 11) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–122, with the correction in `seq` 11) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each call against its naive baseline — the random walk for a level, the commonest class for a direction, the index for a stock — never against zero. Fewer than 20 resolved calls in a cell is too few to read. Skill is how much of the naive forecast's error the calls removed between them, 1 − Σerror ÷ Σnaive error: positive is better than the naive.
 
@@ -66,7 +66,7 @@ Each call against its naive baseline — the random walk for a level, the common
 
 | checks | fired | cascades caused | changed the book |
 |---|---|---|---|
-| 45 | 14 | 12 | 8 |
+| 49 | 14 | 12 | 8 |
 
 ## Board amendments
 
