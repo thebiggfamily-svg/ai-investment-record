@@ -1,6 +1,6 @@
 # Runs and what became of their trades
 
-_Built from the published files (`seq` 1–128) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–130) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each deliberation's planned trades, as its run file froze them, and what the broker made of them, from the execution files. A trade the in-session pass topped up, or that a later decision superseded, says so.
 
@@ -10,12 +10,12 @@ Each deliberation's planned trades, as its run file froze them, and what the bro
 
 | asset | direction | planned | result | filled | price | cost | when |
 |---|---|---|---|---|---|---|---|
-| VUAG.L | sell | £521.21 | awaiting the in-session pass |  |  |  |  |
-| SGLN.L | sell | £178.17 | awaiting the in-session pass |  |  |  |  |
-| CMOD.L | buy | £445.03 | awaiting the in-session pass |  |  |  |  |
-| CSH2.L | buy | £72.08 | awaiting the in-session pass |  |  |  |  |
-| GLTL.L | buy | £68.54 | awaiting the in-session pass |  |  |  |  |
-| INXG.L | buy | £121.10 | awaiting the in-session pass |  |  |  |  |
+| VUAG.L | sell | £521.21 | sent, not yet filled |  |  |  |  |
+| SGLN.L | sell | £178.17 | sent, not yet filled |  |  |  |  |
+| CMOD.L | buy | £445.03 | waiting to be sent |  |  |  |  |
+| CSH2.L | buy | £72.08 | waiting to be sent |  |  |  |  |
+| GLTL.L | buy | £68.54 | waiting to be sent |  |  |  |  |
+| INXG.L | buy | £121.10 | waiting to be sent |  |  |  |  |
 
 ### run-2026-12-24-9477618b
 
