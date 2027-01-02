@@ -1,6 +1,6 @@
 # Scoreboard
 
-_Built from the published files (`seq` 1–131, with the correction in `seq` 11) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
+_Built from the published files (`seq` 1–132, with the correction in `seq` 11) and rebuilt whenever one is published. Not evidence itself: the files it is built from are._
 
 Each call against its naive baseline — the random walk for a level, the commonest class for a direction, the index for a stock — never against zero. Fewer than 20 resolved calls in a cell is too few to read. Skill is how much of the naive forecast's error the calls removed between them, 1 − Σerror ÷ Σnaive error: positive is better than the naive.
 
@@ -15,7 +15,7 @@ Each call against its naive baseline — the random walk for a level, the common
 | geopolitical | level | 25 | 19/25 (76%) | 0.188 | 0.148 | 23/25 (92%) |
 | geopolitical_relevance_assessor | relative | 180 | 93/180 (52%) | 0.011 | 0.226 | 108/180 (60%) |
 | index_allocation | relative | 5 | 3/5 (60%) — too few to read | 0.089 | 0.311 | 5/5 (100%) — too few to read |
-| news_results_assessor | relative | 115 | 62/115 (54%) | -0.013 | 0.220 | 54/115 (47%) |
+| news_results_assessor | relative | 121 | 66/121 (55%) | -0.009 | 0.220 | 59/121 (49%) |
 | sector_assessor | relative | 180 | 53/180 (29%) | -0.175 | 0.243 | 132/180 (73%) |
 | sentiment_assessor | relative | 180 | 74/180 (41%) | -0.098 | 0.232 | 125/180 (69%) |
 | sentiment_macro | direction | 33 | 12/33 (36%) | – | 0.246 | – |
@@ -46,7 +46,7 @@ Each call against its naive baseline — the random walk for a level, the common
 | geopolitical | geopolitical/1.15.0 | level | 23 | 17/23 (74%) | 0.189 | 0.158 | 21/23 (91%) |
 | geopolitical_relevance_assessor | geopolitical_relevance_assessor/1.6.0 | relative | 180 | 93/180 (52%) | 0.011 | 0.226 | 108/180 (60%) |
 | index_allocation | index_allocation/1.9.0 | relative | 5 | 3/5 (60%) — too few to read | 0.089 | 0.311 | 5/5 (100%) — too few to read |
-| news_results_assessor | news_results_assessor/1.8.0 | relative | 115 | 62/115 (54%) | -0.013 | 0.220 | 54/115 (47%) |
+| news_results_assessor | news_results_assessor/1.8.0 | relative | 121 | 66/121 (55%) | -0.009 | 0.220 | 59/121 (49%) |
 | sector_assessor | sector_assessor/1.6.0 | relative | 180 | 53/180 (29%) | -0.175 | 0.243 | 132/180 (73%) |
 | sentiment_assessor | sentiment_assessor/1.7.0 | relative | 180 | 74/180 (41%) | -0.098 | 0.232 | 125/180 (69%) |
 | sentiment_macro | sentiment_macro/1.14.0 | direction | 3 | 0/3 (0%) — too few to read | – | 0.162 | – |
@@ -66,7 +66,7 @@ Each call against its naive baseline — the random walk for a level, the common
 
 | checks | fired | cascades caused | changed the book |
 |---|---|---|---|
-| 52 | 14 | 12 | 10 |
+| 52 | 14 | 12 | 11 |
 
 ## Board amendments
 
